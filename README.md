@@ -412,4 +412,4 @@ Full pinned versions in `requirements.txt`.
 **Branch:** `twitter_acquisition`
 **Group:** Multimodal Broadcast Analytics, IIT Guwahati
 **Supervisor:** Prof. Prithwijit Guha
-**Assigned and Alloted to :** Shlok Verman (M.Tech Scholar, IIT Guwahati)
+**Assigned and Alloted to :** Shlok Verman (M.Tech , IIT Guwahati)
