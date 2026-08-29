@@ -1,0 +1,7 @@
+requests>=2.34.2
+python-dotenv>=1.0.1
+openpyxl>=3.1.2
+vaderSentiment>=3.3.2
+
+matplotlib>=3.8
+numpy>=1.26

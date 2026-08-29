@@ -1,0 +1,9 @@
+venv/
+.env
+__pycache__/
+*.db
+data/
+instagrapi_session_*.json
+
+run_log.jsonl
+token_state.json

@@ -1,0 +1,30 @@
+# ── Acquisition ───────────────────────────────────────────
+requests
+python-dotenv
+instaloader
+
+# ── NLP Core ──────────────────────────────────────────────
+nltk
+spacy
+langdetect
+emoji
+
+# ── Sentiment Analysis ────────────────────────────────────
+vaderSentiment
+transformers
+torch
+
+# ── Topic Modelling ───────────────────────────────────────
+bertopic
+
+# ── Keyword Extraction & ML ───────────────────────────────
+scikit-learn
+
+# ── Progress & Utilities ──────────────────────────────────
+tqdm
+
+# ── Database & Analysis ───────────────────────────────────
+pandas
+matplotlib
+seaborn
+wordcloud
