@@ -1,0 +1,66 @@
+{
+    "experiment": "Multilingual Sentence-BERT",
+    "experiment_version": "1.0",
+    "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "device": "cpu",
+    "dataset": {
+        "total_pairs": 7109,
+        "unique_posts": 125,
+        "total_chunks": 234,
+        "pair_type_counts": {
+            "negative": 4494,
+            "positive": 1931,
+            "hard_negative": 684
+        }
+    },
+    "embedding": {
+        "dimension": 384,
+        "max_sequence_length": 128,
+        "chunk_overlap": 32,
+        "chunk_aggregation": "token_weighted_mean",
+        "normalization": "L2",
+        "embedding_shape": [
+            125,
+            384
+        ]
+    },
+    "weak_label_evaluation": {
+        "roc_auc": 0.9063252909022937,
+        "average_precision": 0.7281395653246833,
+        "positive_prevalence": 0.27162751441834293,
+        "pair_type_similarity_distribution": {
+            "hard_negative": {
+                "count": 684,
+                "mean": 0.5879648923873901,
+                "median": 0.5990840792655945,
+                "std": 0.1275598257780075,
+                "min": 0.20681849122047424,
+                "max": 0.8385034799575806
+            },
+            "negative": {
+                "count": 4494,
+                "mean": 0.16388900578022003,
+                "median": 0.13555699586868286,
+                "std": 0.15772832930088043,
+                "min": -0.14603814482688904,
+                "max": 0.8072194457054138
+            },
+            "positive": {
+                "count": 1931,
+                "mean": 0.6094304919242859,
+                "median": 0.6172364950180054,
+                "std": 0.1510716825723648,
+                "min": 0.05778663605451584,
+                "max": 1.0
+            }
+        }
+    },
+    "evaluation_scope": {
+        "label_source": "assistant_first_pass_weak_event_annotation",
+        "evaluation_type": "exploratory_weak_label_agreement",
+        "independent_gold_test_set": false,
+        "train_test_split": null,
+        "threshold_optimization": false,
+        "warning": "Results represent exploratory agreement with weak labels, not human-verified event-matching performance."
+    }
+}

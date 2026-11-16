@@ -1,0 +1,67 @@
+{
+    "experiment": "assistant_qc_filter_v1",
+    "original_dataset_modified": false,
+    "human_gold_status": "NOT_HUMAN_VERIFIED",
+    "qc_overlay_status": "ASSISTANT_REVIEW_PENDING_HUMAN_QC",
+    "qc_reviewed_posts": 9,
+    "qc_action_counts": {
+        "EXCLUDE_FROM_SINGLE_EVENT_PAIRS": 8,
+        "HOLD_FOR_SOURCE_OR_MEDIA_CHECK": 1
+    },
+    "partition": {
+        "original": {
+            "pair_rows": 8216,
+            "unique_posts": 134,
+            "pair_type_counts": {
+                "negative": 5148,
+                "positive": 2327,
+                "hard_negative": 741
+            },
+            "label_counts": {
+                "0": 5889,
+                "1": 2327
+            }
+        },
+        "retained_exploratory": {
+            "pair_rows": 7109,
+            "unique_posts": 125,
+            "pair_type_counts": {
+                "negative": 4494,
+                "positive": 1931,
+                "hard_negative": 684
+            },
+            "label_counts": {
+                "0": 5178,
+                "1": 1931
+            }
+        },
+        "excluded_flagged_posts": {
+            "pair_rows": 988,
+            "unique_posts": 128,
+            "pair_type_counts": {
+                "negative": 592,
+                "positive": 344,
+                "hard_negative": 52
+            },
+            "label_counts": {
+                "0": 644,
+                "1": 344
+            }
+        },
+        "held_for_source_or_media_check": {
+            "pair_rows": 119,
+            "unique_posts": 120,
+            "pair_type_counts": {
+                "negative": 62,
+                "positive": 52,
+                "hard_negative": 5
+            },
+            "label_counts": {
+                "0": 67,
+                "1": 52
+            }
+        }
+    },
+    "partition_rule": "Exclude takes priority. Otherwise hold if either post has a HOLD action. Retain only unflagged pairs.",
+    "warning": "Retained data remains assistant-labelled weak exploratory data, not human-verified ground truth."
+}

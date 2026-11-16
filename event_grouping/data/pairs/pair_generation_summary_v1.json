@@ -1,0 +1,44 @@
+{
+  "input_annotation_rows": 254,
+  "positive_candidate_posts_used": 128,
+  "weak_negative_anchor_posts_used": 6,
+  "positive_event_groups": {
+    "EVT_001A_VENEZUELA_M49_QUAKE_20260626": 5,
+    "EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624": 57,
+    "EVT_002_IPL_FINAL_RCB_GT_20260531": 12,
+    "EVT_003_US_STRIKES_IRAN_20260626": 34,
+    "EVT_004_MV_EVER_LOVELY_ATTACK_20260625": 8,
+    "EVT_005_MT_KIKU_TANKER_ATTACK_20260627": 12
+  },
+  "positive_pairs_by_event": {
+    "EVT_001A_VENEZUELA_M49_QUAKE_20260626": 10,
+    "EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624": 1596,
+    "EVT_002_IPL_FINAL_RCB_GT_20260531": 66,
+    "EVT_003_US_STRIKES_IRAN_20260626": 561,
+    "EVT_004_MV_EVER_LOVELY_ATTACK_20260625": 28,
+    "EVT_005_MT_KIKU_TANKER_ATTACK_20260627": 66
+  },
+  "total_pairs": 8216,
+  "label_counts": {
+    "0": 5889,
+    "1": 2327
+  },
+  "pair_type_counts": {
+    "negative": 5148,
+    "positive": 2327,
+    "hard_negative": 741
+  },
+  "unique_event_pairs": 20,
+  "all_pairs_are_weak_labels": true,
+  "all_pairs_split": "UNASSIGNED_WEAK_LABELS",
+  "human_gold_test_set_created": false,
+  "notes": [
+    "Only weak_positive_candidate_pending_QC rows form positive clusters.",
+    "Cross-event pairs among positive clusters are negative; catalog-defined related incidents are marked hard_negative.",
+    "Weak-negative anchor posts are paired only with their contextually specified target event groups.",
+    "No excluded, uncertain, multi-event, or context/media-mismatch rows were forced into single-event pairs.",
+    "All input labels are assistant first-pass labels, not human ground truth.",
+    "The annotation release contains Twitter posts only; this is not a cross-platform pair dataset.",
+    "No train/validation/test split is assigned by this script."
+  ]
+}

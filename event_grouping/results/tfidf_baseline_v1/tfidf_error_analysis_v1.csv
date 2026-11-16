@@ -1,0 +1,903 @@
+﻿pair_id,post_uid_a,post_uid_b,platform_a,platform_b,event_id_a,event_id_b,event_name_a,event_name_b,text_a,text_b,label,pair_type,hard_negative_reason,source_query_a,source_query_b,created_at_a,created_at_b,review_confidence_a,review_confidence_b,weak_training_role_a,weak_training_role_b,human_gold_status_a,human_gold_status_b,eligible_for_final_test_set_a,eligible_for_final_test_set_b,label_provenance,split,tfidf_cosine_similarity
+PAIR_b4ee1b1be558a2be,twitter:2070605163044241820,twitter:2070780870445691076,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump is blaming Iran for carrying out a drone strike on a cargo ship in the Strait of Hormuz. He calls it a ""foolish violation"" of the ceasefire agreement with the U.S
+
+https://t.co/qZG8MqTbTk","The US military has conducted strikes on Iranian targets after President Donald Trump accused Iran of a ""foolish violation"" of its truce following an attack on a cargo ship in the Strait of Hormuz.  https://t.co/cMfz6a4OKr https://t.co/PhlAJWbPRI",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:35 +0000 2026,Sat Jun 27 08:06:47 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.2776630435719668
+PAIR_12c56e1aa1537b9f,twitter:2070605163044241820,twitter:2070863096944680993,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump is blaming Iran for carrying out a drone strike on a cargo ship in the Strait of Hormuz. He calls it a ""foolish violation"" of the ceasefire agreement with the U.S
+
+https://t.co/qZG8MqTbTk","‼️ The US military has conducted strikes on Iranian targets after President Donald Trump accused Iran of a ""foolish violation"" of its truce following an attack on a cargo ship in the Strait of Hormuz. https://t.co/3TWna2SBMz",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:35 +0000 2026,Sat Jun 27 13:33:31 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.2776630435719668
+PAIR_6c907daf9274c980,twitter:2070605163044241820,twitter:2070640925433360549,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump is blaming Iran for carrying out a drone strike on a cargo ship in the Strait of Hormuz. He calls it a ""foolish violation"" of the ceasefire agreement with the U.S
+
+https://t.co/qZG8MqTbTk","US strikes Iran after attack on cargo ship in Strait of Hormuz
+
+The US Central Command (CENTCOM) says its forces carried out strikes against Iran as a “powerful response” to Thursday’s attack on a commercial vessel that was transiting the Strait of Hormuz.
+
+The strikes were announced Friday evening, just hours after President Donald Trump accused Iran of carrying out Thursday’s attack, describing it as “a foolish violation” of the ceasefire agreement between both countries.
+
+https://t.co/CDsNpdiGsQ",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:35 +0000 2026,Fri Jun 26 22:50:41 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.2582786803644099
+PAIR_43f0e8843bfadc73,twitter:2070605063421047195,twitter:2070640530497688033,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"🚨 #BREAKING: 🇺🇸 🇮🇷 President Trump claims Iran has violated a ceasefire agreement, alleging drone strikes targeting ships in the Strait of Hormuz.
+
+The Strait of Hormuz remains one of the most strategically sensitive waterways in the world.
+
+https://t.co/qvHzYVi1wn",US strikes Iran after Trump claims ceasefire violated over Strait of Hormuz drone attack https://t.co/MlLPZxRKZb,0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:11 +0000 2026,Fri Jun 26 22:49:07 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.2074373852037232
+PAIR_53b5f68271da2910,twitter:2070605163044241820,twitter:2070640755735928854,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump is blaming Iran for carrying out a drone strike on a cargo ship in the Strait of Hormuz. He calls it a ""foolish violation"" of the ceasefire agreement with the U.S
+
+https://t.co/qZG8MqTbTk","US strikes Iran after drone attack on cargo ship in Strait of Hormuz
+https://t.co/XzekBlEBqG",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:35 +0000 2026,Fri Jun 26 22:50:01 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1963165922743701
+PAIR_3a04d4588fae6c5b,twitter:2070640544749961516,twitter:2070812711332548868,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"The Islamic Republic of Iran shot at least four One Way Attack Drones at Ships transversing the Strait of Hormuz. We knocked down three other Drones. Obviously, this is a foolish violation of our Ceasefire Agreement. President DONALD J. TRUMP https://t.co/DmpsOVhXiM","U.S. Strikes Iran in Response to Attack on Cargo Ship in Strait of Hormuz
+
+While the U.S. managed to strike out three of the drones, one of them hit the upper deck of the Ever Lovely, a commercial vessel owned by a Singaporean subsidiary of the Taiwanese shipping company Evergreen. Trump said that while “damage was done” to the ship, it was able to make it out of the strait without casualties. 
+
+“Obviously, this is a foolish violation of our Ceasefire Agreement,” the president wrote. 
+
+Now boom?
+ https://t.co/MtfWfLQtp0 via @BreitbartNews",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 22:49:11 +0000 2026,Sat Jun 27 10:13:18 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1955876769425662
+PAIR_325623c8d71b46d5,twitter:2070605163044241820,twitter:2070812711332548868,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump is blaming Iran for carrying out a drone strike on a cargo ship in the Strait of Hormuz. He calls it a ""foolish violation"" of the ceasefire agreement with the U.S
+
+https://t.co/qZG8MqTbTk","U.S. Strikes Iran in Response to Attack on Cargo Ship in Strait of Hormuz
+
+While the U.S. managed to strike out three of the drones, one of them hit the upper deck of the Ever Lovely, a commercial vessel owned by a Singaporean subsidiary of the Taiwanese shipping company Evergreen. Trump said that while “damage was done” to the ship, it was able to make it out of the strait without casualties. 
+
+“Obviously, this is a foolish violation of our Ceasefire Agreement,” the president wrote. 
+
+Now boom?
+ https://t.co/MtfWfLQtp0 via @BreitbartNews",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:35 +0000 2026,Sat Jun 27 10:13:18 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1883319477325494
+PAIR_1afbef9bbe87fdd7,twitter:2070605163044241820,twitter:2070641155369210007,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump is blaming Iran for carrying out a drone strike on a cargo ship in the Strait of Hormuz. He calls it a ""foolish violation"" of the ceasefire agreement with the U.S
+
+https://t.co/qZG8MqTbTk","The #UnitedStates has struck #Iran in a tit-for-tat response to a drone strike on a cargo ship, as the ceasefire between the US and Iran that reopened the strait of Hormuz undergoes its greatest test yet. https://t.co/dDZRuqzMPQ",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:35 +0000 2026,Fri Jun 26 22:51:36 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1800283701488136
+PAIR_3f4a947988975cba,twitter:2070605553357775181,twitter:2070640755735928854,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,A suspected Iranian drone attack on a commercial ship in the Strait of Hormuz is raising new concerns about the durability of the U.S.-Iran ceasefire and the security of one of the world’s most important shipping lanes. https://t.co/GIe7y3ZwER,"US strikes Iran after drone attack on cargo ship in Strait of Hormuz
+https://t.co/XzekBlEBqG",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:30:08 +0000 2026,Fri Jun 26 22:50:01 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1742291530383965
+PAIR_f7431d6efe830e36,twitter:2070640544749961516,twitter:2070780870445691076,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"The Islamic Republic of Iran shot at least four One Way Attack Drones at Ships transversing the Strait of Hormuz. We knocked down three other Drones. Obviously, this is a foolish violation of our Ceasefire Agreement. President DONALD J. TRUMP https://t.co/DmpsOVhXiM","The US military has conducted strikes on Iranian targets after President Donald Trump accused Iran of a ""foolish violation"" of its truce following an attack on a cargo ship in the Strait of Hormuz.  https://t.co/cMfz6a4OKr https://t.co/PhlAJWbPRI",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 22:49:11 +0000 2026,Sat Jun 27 08:06:47 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1636413573215487
+PAIR_19e2168a77955353,twitter:2070640544749961516,twitter:2070863096944680993,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"The Islamic Republic of Iran shot at least four One Way Attack Drones at Ships transversing the Strait of Hormuz. We knocked down three other Drones. Obviously, this is a foolish violation of our Ceasefire Agreement. President DONALD J. TRUMP https://t.co/DmpsOVhXiM","‼️ The US military has conducted strikes on Iranian targets after President Donald Trump accused Iran of a ""foolish violation"" of its truce following an attack on a cargo ship in the Strait of Hormuz. https://t.co/3TWna2SBMz",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 22:49:11 +0000 2026,Sat Jun 27 13:33:31 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1636413573215487
+PAIR_e70ccf1fa4da48f5,twitter:2070605163044241820,twitter:2070782116871405585,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump is blaming Iran for carrying out a drone strike on a cargo ship in the Strait of Hormuz. He calls it a ""foolish violation"" of the ceasefire agreement with the U.S
+
+https://t.co/qZG8MqTbTk","US launches new strikes on #Iran after accusing Tehran of breaking ceasefire with drone hit on tanker
+
+The strikes came after the US accused Iran of carrying out a drone attack on a commercial vessel in the Strait of Hormuz on Thursday
+
+https://t.co/Eq7kUfbLBK",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:35 +0000 2026,Sat Jun 27 08:11:44 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1588826581236641
+PAIR_3a75311776630a18,twitter:2070605063421047195,twitter:2070779688507642371,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"🚨 #BREAKING: 🇺🇸 🇮🇷 President Trump claims Iran has violated a ceasefire agreement, alleging drone strikes targeting ships in the Strait of Hormuz.
+
+The Strait of Hormuz remains one of the most strategically sensitive waterways in the world.
+
+https://t.co/qvHzYVi1wn",US launched airstrikes on Iran in retaliation for attacks on ships in the Strait of Hormuz. More: https://t.co/NEptH7O0e5,0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:11 +0000 2026,Sat Jun 27 08:02:05 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1506012309548811
+PAIR_8b82cdd5ab86d32c,twitter:2070605163044241820,twitter:2070640805924970800,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump is blaming Iran for carrying out a drone strike on a cargo ship in the Strait of Hormuz. He calls it a ""foolish violation"" of the ceasefire agreement with the U.S
+
+https://t.co/qZG8MqTbTk","US strikes Iran following attack on cargo ship in Strait of Hormuz
+
+Read more:
+https://t.co/jqm9iLNCRy",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:35 +0000 2026,Fri Jun 26 22:50:13 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1500032026230515
+PAIR_800fc93da4e487b4,twitter:2070605799030694295,twitter:2070780870445691076,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump blamed Iran today for an attack on a ship near Oman, which he said had violated their ceasefire, after Tehran insisted it would control the Strait of Hormuz and warned Gulf states not to side with Washington.
+
+More: https://t.co/9EJ7XJp1mx","The US military has conducted strikes on Iranian targets after President Donald Trump accused Iran of a ""foolish violation"" of its truce following an attack on a cargo ship in the Strait of Hormuz.  https://t.co/cMfz6a4OKr https://t.co/PhlAJWbPRI",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:31:07 +0000 2026,Sat Jun 27 08:06:47 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1459997777850441
+PAIR_b18eaa65cac5cf08,twitter:2070605799030694295,twitter:2070863096944680993,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump blamed Iran today for an attack on a ship near Oman, which he said had violated their ceasefire, after Tehran insisted it would control the Strait of Hormuz and warned Gulf states not to side with Washington.
+
+More: https://t.co/9EJ7XJp1mx","‼️ The US military has conducted strikes on Iranian targets after President Donald Trump accused Iran of a ""foolish violation"" of its truce following an attack on a cargo ship in the Strait of Hormuz. https://t.co/3TWna2SBMz",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:31:07 +0000 2026,Sat Jun 27 13:33:31 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1459997777850441
+PAIR_a9a043b23c36437c,twitter:2070605163044241820,twitter:2070641006572163497,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump is blaming Iran for carrying out a drone strike on a cargo ship in the Strait of Hormuz. He calls it a ""foolish violation"" of the ceasefire agreement with the U.S
+
+https://t.co/qZG8MqTbTk","The U.S military has conducted strikes on Iranian targets after President Donald Trump accused Iran of violating its truce with Washington after a cargo ship passing through the Strait of Hormuz was attacked.
+
+READ MORE HERE: https://t.co/rqpSCruUfG https://t.co/7ThuaC30ic",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:35 +0000 2026,Fri Jun 26 22:51:01 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1448291041259835
+PAIR_c66c79aec01feffa,twitter:2070605163044241820,twitter:2070779812881527187,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump is blaming Iran for carrying out a drone strike on a cargo ship in the Strait of Hormuz. He calls it a ""foolish violation"" of the ceasefire agreement with the U.S
+
+https://t.co/qZG8MqTbTk","ホルムズ海峡で商船が攻撃されたことを受けて、アメリカはイランを空爆。
+US strikes Iran in response to attack on cargo ship in Strait of Hormuz https://t.co/gQo1rgCaFV",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:35 +0000 2026,Sat Jun 27 08:02:35 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1443639968348317
+PAIR_d8b236700c9368b1,twitter:2070605163044241820,twitter:2070863875529159102,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump is blaming Iran for carrying out a drone strike on a cargo ship in the Strait of Hormuz. He calls it a ""foolish violation"" of the ceasefire agreement with the U.S
+
+https://t.co/qZG8MqTbTk","On the 26th, U.S. Central Command, which oversees the Middle East, announced on X that it had carried out airstrikes on Iranian missile and drone storage facilities and radar installations. 
+It stated that the strikes were in retaliation for #Iran ’s attack on the 25th against a cargo ship sailing through the Strait of #Hormuz , 
+a key chokepoint for energy transportation. In response to the U.S. airstrikes, the Iranian Revolutionary Guard announced that it had carried out retaliatory attacks against U.S. military bases in the region.
+
+This exchange of attacks is the first since the U.S. and Iran signed a memorandum of understanding to end hostilities on the 17th. 
+If tensions escalate, it could affect U.S.-Iran talks aimed at reaching a final agreement, including on the nuclear issue.
+
+Airstrikes Target Drone Storage Facilities and Other Sites
+In a social media post on the 26th, prior to the announcement of the airstrikes, U.S. President Trump explained that Iran had launched at least four drones on the 25th. 
+He stated that the U.S. military shot down three of them, while the remaining one struck a cargo ship, which reportedly continued on its course. Trump criticized the incident as a “foolish violation of the ceasefire agreement.”
+
+According to U.S. Central Command, the target of the Iranian drone attack was a Singapore-flagged cargo ship sailing off the coast of Oman as it attempted to exit the Strait of Hormuz. 
+The U.S. military stated that it carried out the airstrikes in response. U.S. Vice President #Vance posted on X, “We will respond to violence with violence,” condemning Iran’s attack.
+
+https://t.co/ifdEKyfPeI",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:35 +0000 2026,Sat Jun 27 13:36:37 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1432317020621489
+PAIR_a2a354b3b2968e60,twitter:2070604686051418618,twitter:2070812711332548868,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"Trump Finally Admits Iran Struck a Ship in the Strait
+
+Iran’s navy has spent the last 24 hours making something very clear to Trump, to Israel, and to every shipping company on Earth: nobody moves through the Strait of Hormuz without the IRGC’s permission. Yesterday it was a Singaporean cargo ship that Iran disabled. Multiple vessels are now reportedly turning around and requesting clearance from Iran directly before even attempting the strait.
+
+Now here’s what is incredibly revealing.
+
+Trump finally admitted, for the first time, that something happened. He posted that Iran launched four one-way attack drones at ships crossing the strait, that one of them hit a cargo ship and caused damage, and that the US shot down the other three. He called it a “foolish violation” of the ceasefire.
+
+Notice what’s missing from that post. CENTCOM didn’t acknowledge this yesterday. Trump didn’t acknowledge this yesterday. He only said something once it became too obvious to bury.
+
+Just yesterday, Trump stood in front of farmers and gave a speech where he claimed Iran “no longer has a navy” and that the United States controls the Strait of Hormuz. He also claimed that damaged cargo ship was able to simply continue on its way out of the strait. That part is false.
+
+Trump also told farmers yesterday that Iran has agreed to use all their unfrozen cash to purchase American crops. That’s another blatant lie. A con. Iran has said in no uncertain terms that they will absolutely not be doing that, and that they will have full say over how they spend their money. The signed MOU backs them up.
+
+There’s more on what’s actually happening to US military infrastructure in the region right after this, and trust me, it’s worse than anything the Pentagon wants you to know. If you want to keep getting this kind of reporting without interruption, now is a great time to subscribe to Meidas+.
+
+— Ben Meiselas","U.S. Strikes Iran in Response to Attack on Cargo Ship in Strait of Hormuz
+
+While the U.S. managed to strike out three of the drones, one of them hit the upper deck of the Ever Lovely, a commercial vessel owned by a Singaporean subsidiary of the Taiwanese shipping company Evergreen. Trump said that while “damage was done” to the ship, it was able to make it out of the strait without casualties. 
+
+“Obviously, this is a foolish violation of our Ceasefire Agreement,” the president wrote. 
+
+Now boom?
+ https://t.co/MtfWfLQtp0 via @BreitbartNews",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:26:41 +0000 2026,Sat Jun 27 10:13:18 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1426354248436321
+PAIR_7c21d3cdebcb0cd6,twitter:2070637454533755210,twitter:2070800853468881294,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"🤍🇻🇪 Over the past several hours, I've been trying to find the most responsible way to help those affected by the earthquakes in Venezuela.
+
+My first step was not to publish a donation address.
+
+Instead, I reached out to humanitarian organizations, shared verified resources, and looked for transparent ways to support those affected.
+
+That process led me to create the Open Relief Initiative: Venezuela Earthquake Response 2026, with the hope of providing a transparent and publicly verifiable way to help address immediate humanitarian needs on the ground.
+
+Before asking anyone to contribute, I wanted to establish clear principles for transparency, accountability, distribution of funds, and governance. Those principles are outlined in the images below.
+
+Official donation address (EVM)
+
+0x80349A686926C4821a2b46cBDCB03E23A8b41946
+
+For your security, please verify that this address matches the one shown in the attached wallet document and the one published on my official X profile (@DeSciValidator) before sending any donation.
+
+Whether you choose to support this initiative or another trusted humanitarian organization, every genuine act of solidarity makes a difference.","KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 22:36:54 +0000 2026,Sat Jun 27 09:26:11 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0008879829112769
+PAIR_2b689f28f494aa98,twitter:2070585399601209397,twitter:2070800853468881294,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"🎙️ ON THE LORD'S SIDE (OTLS) — Christian perspectives on news and current events.
+
+June 26, 2026 - Three stories this morning:
+🔹 A few seconds of earthquake have flattened high-rise buildings in Venezuela 
+
+🔹 Nigeria's First Lady is proudly handing poor citizens grants to start roadside akara and roasted-corn stalls.
+
+🔹 A retired broadcaster was murdered by a man who once guarded her gate, who reportedly confessed he did it ""to teach her a lesson.""
+
+▶️ Listen now on https://t.co/QtzBXerOhn
+
+▶️ Listen now on Spotify: https://t.co/47B4KQhj9o
+📣 Join our WhatsApp Channel: https://t.co/0hZkU5CIxt
+📲 Follow GospelBells Radio on X: @GospelBelsRadio
+📲 Follow Olufemi on X: @OlufemiOG","KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 19:10:03 +0000 2026,Sat Jun 27 09:26:11 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0009914236398975
+PAIR_bf31a9fda2a467ae,twitter:2070586805834125389,twitter:2070800853468881294,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"In a gesture of solidarity with the people of the Bolivarian Republic of Venezuela, India has launched Operation Amistad, a Humanitarian Assistance and Disaster Relief (HADR) mission, in response to the devastating earthquake that has caused extensive loss of life, injuries and widespread destruction.
+
+As part of the operation, two Indian Air Force C-17 Globemaster aircraft departed for Venezuela on the morning of 26 June 2026, carrying humanitarian relief supplies and a 41 member rescue team to assist the ongoing relief and rescue efforts. 
+
+The relief consignment included a self-reliant Indian medical task force, an Indian Army Field Hospital unit with HADR pallets and medicines, 30 tons of relief supplies, 6 tons of medicines and medical equipment and 2 BHISHM cube portable hospitals.
+
+The 41-member team, comprising experienced rescue personnel and medical professionals, will work closely with the Venezuelan authorities in search and rescue operations, emergency medical care and humanitarian relief efforts in the affected areas.","KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 19:15:38 +0000 2026,Sat Jun 27 09:26:11 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0010338633150622
+PAIR_a909e114b0634e25,twitter:2070800853468881294,twitter:2070811267191734437,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว","In a gesture of solidarity with the people of the Bolivarian Republic of Venezuela, India has launched Operation Amistad, a Humanitarian Assistance and Disaster Relief (HADR) mission, in response to the devastating earthquake that has caused extensive loss of life, injuries and widespread destruction.
+
+As part of the operation, two Indian Air Force C-17 Globemaster aircraft departed for Venezuela on the morning of 26 June 2026, carrying humanitarian relief supplies and a 41 member rescue team to assist the ongoing relief and rescue efforts. 
+
+The relief consignment included a self-reliant Indian medical task force, an Indian Army Field Hospital unit with HADR pallets and medicines, 30 tons of relief supplies, 6 tons of medicines and medical equipment and 2 BHISHM cube portable hospitals.
+
+The 41-member team, comprising experienced rescue personnel and medical professionals, will work closely with the Venezuelan authorities in search and rescue operations, emergency medical care and humanitarian relief efforts in the affected areas.",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Sat Jun 27 09:26:11 +0000 2026,Sat Jun 27 10:07:34 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0010338633150622
+PAIR_df5a33db6c199fa6,twitter:2070770107781964239,twitter:2070800853468881294,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"Operation Amistad (2026): India Extends a Helping Hand to Venezuela 
+
+When devastating earthquakes struck Venezuela, India once again demonstrated its commitment to global humanitarian values by launching Operation Amistad, a Humanitarian Assistance and Disaster Relief (HADR) mission on 26 June 2026. The word ""Amistad"", meaning ""Friendship"" in Spanish, perfectly reflects the spirit of this mission.
+
+Under Operation Amistad, India deployed two Indian Air Force C-17 Globemaster III aircraft carrying over 35 tonnes of humanitarian aid, including medicines, medical equipment, emergency shelters, food supplies, and other essential relief materials. A 41-member Indian Army medical contingent, supported by a field hospital, was also sent to provide immediate medical care and humanitarian assistance to earthquake-affected communities.
+
+The mission highlights India's growing role as a global first responder during natural disasters and humanitarian crises. It also reflects the timeless Indian philosophy of ""Vasudhaiva Kutumbakam"" (The World is One Family), emphasizing compassion, solidarity, and international cooperation beyond borders.
+#OperationAmistad #India #Venezuela #HumanitarianAid #HADR #DisasterRelief #IndianAirForce #C17Globemaster #IndianArmy #MedicalMission #GlobalSolidarity #VasudhaivaKutumbakam #FirstResponder #HumanitarianMission #EmergencyRelief #InternationalCooperation #CurrentAffairs #UPSC #SSC #StatePCS","KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Sat Jun 27 07:24:01 +0000 2026,Sat Jun 27 09:26:11 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0010727713200679
+PAIR_31ee1749454c597d,twitter:2070615647529128373,twitter:2070800853468881294,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"There are many people talking about not politicizing the situation in Venezuela. Well, let me tell you something: go to hell, all of you. Of course, the situation in Venezuela needs to be politicized. Why? Simply because it's impossible not to see how everyone in the government was sucking the nation's resources dry and dividing them among themselves, from Chávez to Maduro and all their cronies. It's infuriating to see how they destroyed the private sector and amassed resources in the hands of a few elites while the people starved to death.
+
+Let me give you some simple examples of the corruption experienced in Venezuela over the years since Chavismo came to power:
+
+-This investigation identified at least 86 corruption investigations outside Venezuela, with 52 cases accounting for more than US$30 billion related to money laundering operations. (https://t.co/6kqnNPDPN5)
+
+-PDVSA accumulated $21.2 billion in accounts receivable after using intermediaries to export oil under sanctions. (https://t.co/oSWBtN9k51)
+
+-Between 2004 and 2014, an estimated $11 billion went missing from PDVSA, according to a 2016 Venezuelan National Assembly investigation. (https://t.co/vPBPnNnncb)
+
+-PDVSA has been directly or indirectly involved in 90% of the corruption cases it tracks.(https://t.co/IOEeN0Jbh6)
+
+-While Chávez preached socialism, his parents and brothers (Adelis, Argenis, and Aníbal) took over Barinas. Whistleblowers and regional investigations presented dossiers showing the family acquired thousands of hectares of prime agricultural land, luxury vehicles, and massive cattle ranches using frontmen. Unfinished state public works projects—like a $93 million soccer stadium overseen by Adelis Chávez—became notorious black holes for public money( https://t.co/ojuDMKNm4P.)
+
+-Alejandro Andrade (Chávez's former bodyguard turned Treasurer): Arrested and convicted in the U.S. after pleading guilty to a $1 billion bribery scheme. He rigged Venezuela’s currency exchange system, allowing favored elites to buy cheap state dollars and sell them on the black market for infinite profit. The U.S. seized his fleet of luxury vehicles, private show horses, and multi-million dollar mansions in Palm Beach.  (https://t.co/g8PtxzHsJt)
+
+-María Gabriela Chávez held upwards of $4.2 billion in accounts across Andorra and American banks(https://t.co/yObU79FwHG // https://t.co/OT5d2mEHJs)
+
+These are just a few of the thousands of corruption cases in Venezuela and the enormous international money laundering network they operated. Now tell me, how could the Venezuelan people not be completely outraged when equality and dignity were proclaimed while a few elites enriched themselves with the nation's resources?
+
+At the same time that these people were getting rich, the nation was getting poorer, the middle class was disappearing and all of Venezuela was falling into poverty.
+
+Let me share with ya'll a little bit of everything that was being destroyed in Venezuela:
+
+-Unofficial survey by more than 200 doctors found 76% of public hospitals lacked basic medicines that should be available in any functional public hospital, up from 55% in 2014 and 67% in 2015. (https://t.co/LhxnXMg4LY)
+
+-A later public-health review described Venezuela’s health system as near collapse, citing water and electricity shortages, infrastructure decline, and emigration of health personnel as causes of progressive loss of health-system capacity.(https://t.co/TDWFKjpIMr)
+
+-The public-health and humanitarian evidence repeatedly points to weak electricity, water, hospital capacity, and logistics. The BTI 2026 country report says 70% of hospitals lack regular access to water and electricity, 56% of hospital beds are inoperable, and laboratory capacity has fallen to about 10% of former capacity. (https://t.co/LQcDSGBrdf)
+
+This reflects a country entering a mass-casualty disaster with hospitals already short of medicines, electricity, water, doctors, operating rooms, beds, and supplies is not just unlucky. It is structurally exposed.
+
+This, my friends, is the cursed legacy of the Chavista plague, ideologically sustained from La Havana.
+
+Do you still think it's unfair to blame the government for all the misfortunes before the earthquake, for all the ineptitude in managing the country? For leaving the country in such a precarious situation that the earthquake greatly exposed the precarious state of Venezuela?","KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 21:10:15 +0000 2026,Sat Jun 27 09:26:11 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0011249987257536
+PAIR_ec0d31ab31273b56,twitter:2070800853468881294,twitter:2070874356029571273,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว","An 18-day old infant was pulled alive from the debris of a collapsed building following powerful earthquakes in Venezuela on 27 June 2026, in a dramatic rescue that unfolded amid ongoing search operations. The baby was safely handed over to his father at the site, bringing a moment of relief to rescue teams and bystanders. Nearly an hour and a half later, the mother of the child was also rescued from the rubble, according to officials involved in the operation. Search and rescue efforts continue in the affected area as authorities assess damage and look for survivors trapped under debris.
+
+#Venezuela #Earthquake #Rescue #BabyRescued #BreakingNews",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Sat Jun 27 09:26:11 +0000 2026,Sat Jun 27 14:18:16 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0012217791566938
+PAIR_7913401172f830fe,twitter:2070606000416325704,twitter:2070800853468881294,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"Venezuela earthquake relief: @DeptofWar and @StateDept are working with our partners to help the Venezuelan people
+
+U.S. Marine Corps Maj. Gen. Kevin J. Jarrard met with Venezuelan Chief of Defense Gen. Gustavo González López and other senior leaders today to conduct an assessment of Simón Bolívar International Airport and coordinate relief efforts in Venezuela.
+
+Maj. Gen. Jarrard is the senior #SOUTHCOM official on the ground and is working closely with partners to plan, coordinate, and direct the U.S. military’s support to the rapid, life-saving movement of response personnel, equipment, and humanitarian assistance into affected areas.
+
+The U.S. military is supporting U.S. government relief operations in Venezuela following the devastating earthquakes that struck the nation June 24, 2026.
+@SecWar @WHAAsstSecty @usembassyve @USForeignAssist @USAenEspanol","KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 20:31:55 +0000 2026,Sat Jun 27 09:26:11 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0013345002464104
+PAIR_73c12cb11dd9803d,twitter:2070611597530443996,twitter:2070800853468881294,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"Venezuela earthquake relief: @DeptofWar and @StateDept are working with our partners to help the Venezuelan people
+
+U.S. Marine Corps Maj. Gen. Kevin J. Jarrard met with Venezuelan Chief of Defense Gen. Gustavo González López and other senior leaders today to conduct an assessment of Simón Bolívar International Airport and coordinate relief efforts in Venezuela.
+
+Maj. Gen. Jarrard is the senior #SOUTHCOM official on the ground and is working closely with partners to plan, coordinate, and direct the U.S. military’s support to the rapid, life-saving movement of response personnel, equipment, and humanitarian assistance into affected areas.
+
+The U.S. military is supporting U.S. government relief operations in Venezuela following the devastating earthquakes that struck the nation June 24, 2026.
+@SecWar @WHAAsstSecty @usembassyve @USForeignAssist @USAenEspanol","KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 20:54:09 +0000 2026,Sat Jun 27 09:26:11 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0013345002464104
+PAIR_50ad0bf7ce28fa82,twitter:2070800853468881294,twitter:2070907290589266182,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว","27 giugno 2026, Venezuela 
+
+SONO BESTIE
+
+Il narcoterrorista #Diosdado_Cabello ha annunciato che a partire dalle 20:00 di oggi 26 giugno è ristretto l'accesso dei volontari e degli aiuti a #La_Guaira. 
+Diosdado ha le mani macchiate del sangue del popolo venezuelano e le macchia ancora di più in questa tragedia.
+
+#27giugno #Venezuela #Cabello 
+#Terremoto #Earthquake 
+#AmericaLatina #AmericaNews
+
+https://t.co/qOTb8Yvx9b",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Sat Jun 27 09:26:11 +0000 2026,Sat Jun 27 16:29:08 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0014658321937448
+PAIR_aec49ec497bf87de,twitter:2070623817190297967,twitter:2070800853468881294,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"IARU Venezuela Earthquake - 25th June 2026 Frequency clearance requested. All amateur radio colleagues in Americas and the rest of the world protect the following frequency used by Venezuelan amateur radio operators:
+
+40 m: 7135 kHz LSB—  Please share, tu
+
+https://t.co/rqacVs8vKr https://t.co/kWUrwkw8Mm","KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 21:42:43 +0000 2026,Sat Jun 27 09:26:11 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0015458879758427
+PAIR_d16dae339ff3cb53,twitter:2070592241114976688,twitter:2070800853468881294,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"Binance pledges $3 million in humanitarian aid to support users affected by the recent Venezuela earthquake.
+
+The exchange will also waive Binance Pay P2P and merchant fees until July 2, 2026, to help affected users access funds more easily. https://t.co/xw8tJImJrh","KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 19:37:14 +0000 2026,Sat Jun 27 09:26:11 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0016181383100002
+PAIR_00a4e5f5a41b63c3,twitter:2070800853468881294,twitter:2070839602487996535,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว","𝗩𝗲𝗻𝗲𝘇𝘂𝗲𝗹𝗮 𝗘𝗮𝗿𝘁𝗵𝗾𝘂𝗮𝗸𝗲 𝗖𝗿𝗶𝘀𝗶𝘀 𝟮𝟬𝟮𝟲 — 𝗦𝗲𝗶𝘀𝗺𝗶𝗰 𝗗𝗼𝘂𝗯𝗹𝗲𝘁𝘀 .
+
+#UPSC #CurrentAffairs #Geography #DisasterManagement #InternationalRelations #Earthquake #Venezuela #SeismicDoublet #UPSC2027 #VajiraoIASAcademy https://t.co/xr1nt9ujKa",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Sat Jun 27 09:26:11 +0000 2026,Sat Jun 27 12:00:10 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0017586589386965
+PAIR_ac84d75641896617,twitter:2070800853468881294,twitter:2070847426387214386,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว","Urgent earthquake response in Venezuela:
+This morning, U.S. Marine Corps Maj. Gen. Kevin J. Jarrard and the #SOUTHCOM team on the ground in Venezuela are coordinating with the @StateDept, as well as Venezuelan, Argentine, and Chilean response leaders, to deploy teams to rescue sites.
+
+The @DeptofWar is supporting State Department-led U.S. government relief operations in Venezuela following the devastating earthquakes that struck the nation on June 24, 2026. @SecWar @WHAAsstSecty @usembassyve @USForeignAssist @USAenEspanol",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Sat Jun 27 09:26:11 +0000 2026,Sat Jun 27 12:31:15 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0018085486708514
+PAIR_cfd4d1cb8bc8e447,twitter:2070800853468881294,twitter:2070851918403100741,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว","Urgent earthquake response in Venezuela:
+This morning, U.S. Marine Corps Maj. Gen. Kevin J. Jarrard and the #SOUTHCOM team on the ground in Venezuela are coordinating with the @StateDept, as well as Venezuelan, Argentine, and Chilean response leaders, to deploy teams to rescue sites.
+
+The @DeptofWar is supporting State Department-led U.S. government relief operations in Venezuela following the devastating earthquakes that struck the nation on June 24, 2026. @SecWar @WHAAsstSecty @usembassyve @USForeignAssist @USAenEspanol",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Sat Jun 27 09:26:11 +0000 2026,Sat Jun 27 12:49:06 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0018085486708514
+PAIR_54826dac55e5f2e3,twitter:2070715256138297545,twitter:2070800853468881294,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"🇻🇪 BINANCE'S GREAT STEPS FOR VENEZUELA
+
+Binance is donating $3M in USDT to Venezuelan earthquake victims and waiving all P2P merchant fees until July 2, 2026.
+​
+#Binance #VenezuelaNoEstáSola
+#Bitcoin https://t.co/wCtBzVbKI4","KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Sat Jun 27 03:46:03 +0000 2026,Sat Jun 27 09:26:11 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0018406753208024
+PAIR_eb0645c4619247ed,twitter:2070607576761589866,twitter:2070800853468881294,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"2026 JUN 26 Apocalypse in Venezuela Earthquake Causes Disaster 10’s thousands of people missing death toll will be in multiple of thousands
+
+JUST 1 MINUTE BROUGHT VENEZUELAN APOCALYPSE.
+
+https://t.co/5bt4QTZsY3 https://t.co/0Vee6K7Kiy","KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 20:38:10 +0000 2026,Sat Jun 27 09:26:11 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0019773021694052
+PAIR_05daa200ee41268d,twitter:2070616902661984417,twitter:2070800853468881294,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"Triggered by the June 24, 2026, earthquakes this week in Venezuela, groundwater-level changes were recorded, across the globe, in a USGS monitoring well near Anderson, South Carolina.  
+
+How can this be? 
+
+✅ Seismic events release tremendous amounts of seismic energy.  
+
+✅ Seismic waves can travel thousands of miles, compressing and expanding aquifers as they pass, causing temporary fluctuations in groundwater levels.  
+
+✅ Not all wells react to every earthquake, but individual wells can display unique hydrologic behaviors. 
+
+In this case, the response is easy to spot in continuous groundwater data from a well located nearly 2,000 miles from the epicenter. 
+
+Because of continuous monitoring by the USGS and cooperating agencies, we have a network of groundwater wells where water-level changes can sometimes be observed after large earthquakes around the world.  
+
+Learn about how earthquakes can affect groundwater levels thousands of miles away - https://t.co/kVdVm6QOpe 
+
+📷: USGS Earthquake Epicenter map combined with groundwater well continuous data from the well’s monitoring location page showing the impact in the groundwater depth on June 24, 2026. Well ID 343714082285600 
+
+#Groundwater #Monitoring #Earthquake","KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 21:15:14 +0000 2026,Sat Jun 27 09:26:11 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0020264584651527
+PAIR_fdb960bec643d6ba,twitter:2070760735064342715,twitter:2070839602487996535,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"Soccer player’s wife dies shielding daughter in Venezuela earthquake .... hectorbello_02 Jun 26 2026 
+
+Siempre vas a ser nuestra heroína favorita mami, me voy a encargar de recordarle a nuestra bebe lo maravillosa que fuiste lo mucho que la amabas, le contaré la historia de como la salvaste amor como diste tu propia vida por nuestra hijaaa que fuiste una mujer valiente que dando tus últimos suspiros nunca la abandonaste mami, pero algo no te puedo perdonar mami me dejaste el alma destrozada me dejaste solo la lucha siempre decíamos que era de los dos mami, te acuerdas que me pasaste una foto y te dije, esa niña si esta bella y me dijiste yo también verdad y te echaste a reír, te dije si tu también estas bella pero no más que yo jajaja reíamos por tlf y la bebe siempre cortaba la llamada, cuando nos colocabamos los filtros y la bebe se asustaba jajaja decía papi no gusta, ay mi andreaaaa mami me destrozaste el alma😭💔😭💔😭💔😭💔
+
+Siempre te voy a recordar mami siempre, recuerdas que siempre te decía que toda la vida ibas hacer la mujer mias💔😭💔💔😭😭 te reías toda enamorada y se te colocaban los cachetes rojo mami ay adreeeaaaa mami no puedo con esto amor de verdad no puedo 💔💔💔💔💔💔💔💔
+
+https://t.co/kie6F9Ep9p","𝗩𝗲𝗻𝗲𝘇𝘂𝗲𝗹𝗮 𝗘𝗮𝗿𝘁𝗵𝗾𝘂𝗮𝗸𝗲 𝗖𝗿𝗶𝘀𝗶𝘀 𝟮𝟬𝟮𝟲 — 𝗦𝗲𝗶𝘀𝗺𝗶𝗰 𝗗𝗼𝘂𝗯𝗹𝗲𝘁𝘀 .
+
+#UPSC #CurrentAffairs #Geography #DisasterManagement #InternationalRelations #Earthquake #Venezuela #SeismicDoublet #UPSC2027 #VajiraoIASAcademy https://t.co/xr1nt9ujKa",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Sat Jun 27 06:46:46 +0000 2026,Sat Jun 27 12:00:10 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0020401685644485
+PAIR_1fae010a80c46132,twitter:2070592672549527866,twitter:2070800853468881294,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Northern Venezuela M7.2/M7.5 earthquake sequence,Northern Venezuela M7.2/M7.5 earthquake sequence,"🗺️ Venezuela
+
+📅 June 26, 2026
+
+🏚️ Catastrophic scenes reveal the sheer scale of destruction left by the powerful earthquake in Venezuela — entire neighborhoods reduced to mountains of rubble and twisted steel.
+
+#VenezuelaEarthquake #MassiveDestruction #EarthquakeDevastation #VenezuelaDisaster #Rubble","KEY MESSAGES: ภัยพิบัติแผ่นดินไหวเวเนซุเอลา ทำไม ‘กรุงการากัส’ เสียหายหนักและเปราะบางที่สุด
+
+เหตุการณ์แผ่นดินไหวรุนแรง 2 ครั้งซ้อน (Double Earthquake) ที่เวเนซุเอลา ขนาด 7.2 และ 7.5 เมื่อวันที่ 25 มิถุนายนที่ผ่านมา ถือเป็นแผ่นดินไหวครั้งรุนแรงที่สุดของประเทศนับตั้งแต่ปี 1900 
+
+ยอดเสียชีวิตล่าสุดพุ่งทะลุ 920 รายแล้ว และมีผู้บาดเจ็บอีกกว่า 3,000 คน ขณะที่ทีมกู้ภัยที่ยังทำงานแข่งกันเวลา เชื่อว่ายังมีผู้คนอีกจำนวนมากที่ติดอยู่ใต้ซากปรักหักพัง 
+
+มีหลายพื้นที่ได้รับความเสียหายอย่างหนัก โดยเฉพาะในรัฐลากวยรา (La Guaira) ซึ่งเป็นที่ตั้งของท่าเรือและสนามบินหลักของประเทศ รวมถึงพื้นที่ชายฝั่งตอนเหนือและกรุงการากัส โดยเฉพาะย่านโลสปาโลสกรันเดส (Los Palos Grandes) และอัลตามิรา (Altamira) ซึ่งถือเป็นย่านศูนย์กลางเศรษฐกิจ การค้า ร้านอาหาร และสถานทูตต่างประเทศที่ทันสมัยและปลอดภัยที่สุดแห่งหนึ่งในเมืองหลวงของเวเนซุเอลา
+
+คำถามที่เกิดขึ้นคือ ทำไมกรุงการากัส เมืองหลวง จึงได้รับความเสียหายอย่างหนักและมีความเปราะบางกับแผ่นดินไหวครั้งนี้
+
+สำนักข่าว Al Jazeera และนักธรณีฟิสิกส์ได้วิเคราะห์ 4 ปัจจัยสำคัญที่อาจตอบคำถามข้างต้น
+
+1. ทำเลที่ตั้งบน ‘แอ่งตะกอนลึก’ (deep sedimentary basin) และรอยต่อเปลือกโลก: เวเนซุเอลาตั้งอยู่บนรอยต่อระหว่างแผ่นเปลือกโลกแคริบเบียนและแผ่นอเมริกาใต้เป็นทุนเดิมอยู่แล้ว จึงเกิดแผ่นดินไหวใหญ่หลายครั้งจากการเคลื่อนตัวของแผ่นเปลือกโลกในอดีต ยิ่งไปกว่านั้น วาชาน ไรท์ นักธรณีฟิสิกส์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก อธิบายว่า กรุงการากัสตั้งอยู่บน ""แอ่งตะกอนลึก"" ซึ่งภูมิประเทศลักษณะนี้จะขยายความรุนแรงของคลื่นแผ่นดินไหวให้ทรงพลังยิ่งขึ้น
+
+2. แผ่นดินไหวที่จุดกำเนิดอยู่ตื้น (Shallow Earthquake): จุดศูนย์กลางแผ่นดินไหวครั้งนี้เกิดลึกเพียง 7.8 กิโลเมตร ซึ่งถือว่าตื้นมาก พลังงานมหาศาลจึงไม่ได้ถูกดูดซับผ่านชั้นหินด้านล่าง แต่ถูกปลดปล่อยเข้าสู่ผิวดินและย่านชุมชนโดยตรง ทำให้อานุภาพทำลายล้างรุนแรงกว่าแผ่นดินไหวที่ระดับลึก
+
+3. ‘บาร์ริโอส’ (Barrios) ชุมชนแออัดบริเวณเชิงเขา: เป็นระเบิดเวลาของกรุงการากัส คาดการณ์ว่ามีประชากรเกือบครึ่งหนึ่งของเมืองหลวง (จากทั้งหมด 5 ล้านคน) อาศัยอยู่ในชุมชนไม่เป็นทางการ หรือ ‘บาร์ริโอส’ ซึ่งเป็นบ้านอิฐบล็อกราคาถูกที่สร้างกันเองโดยไม่มีเสาเข็มหรือการเสริมเหล็ก ซึ่งเป็นโครงสร้างที่ไม่มีความปลอดภัย และบ้านเหล่านี้ก็ตั้งอยู่บนทางลาดชันของภูเขา เมื่อเกิดแรงสั่นสะเทือน โครงสร้างเหล่านี้จึงถล่มลงมาได้ง่าย 
+
+4. พิษเศรษฐกิจและการคว่ำบาตรจากนานาชาติ: ทำให้โครงสร้างพื้นฐานขาดงบประมาณในการดูแลรักษา นอกจากนี้ยังขาดการลงทุนในการวางผังเมืองและข้อกำหนดตึกอาคารที่ต้านทานแผ่นดินไหว โดยก่อนหน้านี้เวเนซุเอลาเผชิญกับมาตรการคว่ำบาตรจากชาติตะวันตกมานานหลายทศวรรษ แม้ช่วงต้นปี 2026 สหรัฐฯ จะเริ่มยกเลิกมาตรการคว่ำบาตรบางส่วน หลังใช้ปฏิบัติการทางทหารที่นำไปสู่การเปลี่ยนผ่านอำนาจจากอดีตประธานาธิบดีนิโคลัส มาดูโร สู่เดลซี โรดริเกซ แต่กรุงการากัสก็ยังคงบอบช้ำและไม่สามารถฟื้นฟูระบบโครงสร้างพื้นฐานได้ทันเวลา
+
+สำหรับสถานการณ์ล่าสุด ทีมกู้ภัยและเจ้าหน้าที่อาสาสมัครยังคงทำงานแข่งกับเวลาเพื่อค้นหาผู้รอดชีวิตที่อาจติดอยู่ใต้ซากปรักหักพัง ขณะที่ประชาชนอีกนับล้านคนในกรุงการากัสยังต้องเผชิญกับภาวะไม่มีไฟฟ้าใช้ ท่ามกลางความกังวลว่าข้อจำกัดด้านงบประมาณและปัญหาวิกฤตเศรษฐกิจที่สะสมมานาน จะทำให้การฟื้นฟูเยียวยาเมืองหลวงแห่งนี้เป็นไปได้อย่างล่าช้า
+
+ภาพ: REUTERS / Fausto Torrealba
+
+#PrayForvenezuela #Venezuela #แผ่นดินไหว",1,positive,,Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 19:38:57 +0000 2026,Sat Jun 27 09:26:11 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.0020814453158712
+PAIR_e28ebf82100c8b4e,twitter:2070779688507642371,twitter:2070812642369749356,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,US launched airstrikes on Iran in retaliation for attacks on ships in the Strait of Hormuz. More: https://t.co/NEptH7O0e5,Tanker struck in the Strait of Hormuz as Iran and US launch attacks in region https://t.co/bmVoEb18rk,0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Sat Jun 27 08:02:05 +0000 2026,Sat Jun 27 10:13:02 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1443564447400852
+PAIR_cecc25cd876a9105,twitter:2070640755735928854,twitter:2070812213053407546,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,"US strikes Iran after drone attack on cargo ship in Strait of Hormuz
+https://t.co/XzekBlEBqG","BREAKING: 🇮🇷 🇺🇸 Iran just attacked another ship in the Strait of Hormuz.
+
+Last time this happened, the U.S. responded with retaliatory strikes.",0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 22:50:01 +0000 2026,Sat Jun 27 10:11:20 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1312250447689365
+PAIR_36200f18801bda11,twitter:2070640929904492916,twitter:2070812213053407546,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,U.S. Carries Out Strikes Against Iran in Response to Attack on Ship in Strait of Hormuz #Time https://t.co/ZTKJVVJhUi,"BREAKING: 🇮🇷 🇺🇸 Iran just attacked another ship in the Strait of Hormuz.
+
+Last time this happened, the U.S. responded with retaliatory strikes.",0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 22:50:42 +0000 2026,Sat Jun 27 10:11:20 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1306095037149409
+PAIR_437c754cad417a7c,twitter:2070779670358823001,twitter:2070812642369749356,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,US has launched airstrikes on Iran — retaliation for the ship attacks near the Strait of Hormuz. 💥🌊 https://t.co/ZYQifGthWE,Tanker struck in the Strait of Hormuz as Iran and US launch attacks in region https://t.co/bmVoEb18rk,0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Sat Jun 27 08:02:01 +0000 2026,Sat Jun 27 10:13:02 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1277696813395223
+PAIR_f6c8d7ee34df9830,twitter:2070640755735928854,twitter:2070811434309603417,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,"US strikes Iran after drone attack on cargo ship in Strait of Hormuz
+https://t.co/XzekBlEBqG","🚨 BREAKING:
+
+🇺🇸🇮🇷 IRAN JUST ATTACKED ANOTHER SHIP IN THE STRAIT OF HORMUZ
+
+LAST TIME THEY DID THIS, U.S. RESPONDED WITH STRIKES ON IRAN'S DRONE FACILITIES
+
+US-IRAN INSIDERS SAY THAT TALKS SCHEDULED FOR TOMORROW ARE ABOUT TO FAIL
+
+THIS IS EXTREMELY BAD FOR MARKETS... https://t.co/aVbYk0xzfE",0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 22:50:01 +0000 2026,Sat Jun 27 10:08:14 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1221342323649163
+PAIR_0e5911da4365dda0,twitter:2070640755735928854,twitter:2070812501223088595,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,"US strikes Iran after drone attack on cargo ship in Strait of Hormuz
+https://t.co/XzekBlEBqG","BREAKING:
+
+🇺🇸🇮🇷 IRAN JUST ATTACKED ANOTHER SHIP IN THE STRAIT OF HORMUZ
+
+LAST TIME THEY DID THIS, U.S. RESPONDED WITH STRIKES ON IRAN'S DRONE FACILITIES
+
+US-IRAN INSIDERS SAY THAT TALKS SCHEDULED FOR TOMORROW ARE ABOUT TO FAIL
+
+THIS IS EXTREMELY BAD FOR MARKETS...",0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 22:50:01 +0000 2026,Sat Jun 27 10:12:28 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1221342323649163
+PAIR_5db34b0879d710eb,twitter:2070779341420499074,twitter:2070811434309603417,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,US launches strikes on Iran after cargo ship attack in Strait of Hormuz https://t.co/4ZPog83awl,"🚨 BREAKING:
+
+🇺🇸🇮🇷 IRAN JUST ATTACKED ANOTHER SHIP IN THE STRAIT OF HORMUZ
+
+LAST TIME THEY DID THIS, U.S. RESPONDED WITH STRIKES ON IRAN'S DRONE FACILITIES
+
+US-IRAN INSIDERS SAY THAT TALKS SCHEDULED FOR TOMORROW ARE ABOUT TO FAIL
+
+THIS IS EXTREMELY BAD FOR MARKETS... https://t.co/aVbYk0xzfE",0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Sat Jun 27 08:00:42 +0000 2026,Sat Jun 27 10:08:14 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1184201965772149
+PAIR_885f4e57bd2fd1b0,twitter:2070779341420499074,twitter:2070812501223088595,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,US launches strikes on Iran after cargo ship attack in Strait of Hormuz https://t.co/4ZPog83awl,"BREAKING:
+
+🇺🇸🇮🇷 IRAN JUST ATTACKED ANOTHER SHIP IN THE STRAIT OF HORMUZ
+
+LAST TIME THEY DID THIS, U.S. RESPONDED WITH STRIKES ON IRAN'S DRONE FACILITIES
+
+US-IRAN INSIDERS SAY THAT TALKS SCHEDULED FOR TOMORROW ARE ABOUT TO FAIL
+
+THIS IS EXTREMELY BAD FOR MARKETS...",0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Sat Jun 27 08:00:42 +0000 2026,Sat Jun 27 10:12:28 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1184201965772149
+PAIR_2e3f6c9459f3811d,twitter:2070640805924970800,twitter:2070812213053407546,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,"US strikes Iran following attack on cargo ship in Strait of Hormuz
+
+Read more:
+https://t.co/jqm9iLNCRy","BREAKING: 🇮🇷 🇺🇸 Iran just attacked another ship in the Strait of Hormuz.
+
+Last time this happened, the U.S. responded with retaliatory strikes.",0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 22:50:13 +0000 2026,Sat Jun 27 10:11:20 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1118922374636166
+PAIR_268b62ee67dbbd78,twitter:2070781459544056190,twitter:2070921737257017405,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,We wouldn’t be back to bombing Iran if Iran hadn’t struck a cargo ship in the Strait of Hormuz. Y’all just blame Israel for everything.,"A couple of minutes ago, Iran attacked an oil tanker in the Strait of Hormuz. Iran has effectively broken the ceasefire. I wouldn’t be surprised if the United States retaliates. At the moment, there is major damage, but no fatalities have been reported.",0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Sat Jun 27 08:09:07 +0000 2026,Sat Jun 27 17:26:32 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1091006394502538
+PAIR_33f4606479226a0a,twitter:2070779812881527187,twitter:2070812213053407546,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,"ホルムズ海峡で商船が攻撃されたことを受けて、アメリカはイランを空爆。
+US strikes Iran in response to attack on cargo ship in Strait of Hormuz https://t.co/gQo1rgCaFV","BREAKING: 🇮🇷 🇺🇸 Iran just attacked another ship in the Strait of Hormuz.
+
+Last time this happened, the U.S. responded with retaliatory strikes.",0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Sat Jun 27 08:02:35 +0000 2026,Sat Jun 27 10:11:20 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1088770874113024
+PAIR_6224454f60931a4d,twitter:2070811321470234686,twitter:2070812213053407546,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,US Strikes Iran in Response to Strait of Hormuz Ship Attack https://t.co/MQ7rojP3mZ,"BREAKING: 🇮🇷 🇺🇸 Iran just attacked another ship in the Strait of Hormuz.
+
+Last time this happened, the U.S. responded with retaliatory strikes.",0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Sat Jun 27 10:07:47 +0000 2026,Sat Jun 27 10:11:20 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1077159850849813
+PAIR_91bb91f6c0529f02,twitter:2070812591946162490,twitter:2070863875529159102,twitter,twitter,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,EVT_003_US_STRIKES_IRAN_20260626,Attack on M/T Kiku near the Strait of Hormuz,US strikes on Iranian missile/drone storage and coastal radar sites,"🚨 BREAKING:
+
+🇺🇸🇮🇷 Iran has reportedly attacked another ship in the Strait of Hormuz.
+
+The last time this happened, the U.S. responded with strikes on Iranian drone facilities.
+
+Sources say tomorrow's U.S.-Iran talks are now at risk of collapsing.
+
+If tensions continue to escalate, markets could face significant volatility.","On the 26th, U.S. Central Command, which oversees the Middle East, announced on X that it had carried out airstrikes on Iranian missile and drone storage facilities and radar installations. 
+It stated that the strikes were in retaliation for #Iran ’s attack on the 25th against a cargo ship sailing through the Strait of #Hormuz , 
+a key chokepoint for energy transportation. In response to the U.S. airstrikes, the Iranian Revolutionary Guard announced that it had carried out retaliatory attacks against U.S. military bases in the region.
+
+This exchange of attacks is the first since the U.S. and Iran signed a memorandum of understanding to end hostilities on the 17th. 
+If tensions escalate, it could affect U.S.-Iran talks aimed at reaching a final agreement, including on the nuclear issue.
+
+Airstrikes Target Drone Storage Facilities and Other Sites
+In a social media post on the 26th, prior to the announcement of the airstrikes, U.S. President Trump explained that Iran had launched at least four drones on the 25th. 
+He stated that the U.S. military shot down three of them, while the remaining one struck a cargo ship, which reportedly continued on its course. Trump criticized the incident as a “foolish violation of the ceasefire agreement.”
+
+According to U.S. Central Command, the target of the Iranian drone attack was a Singapore-flagged cargo ship sailing off the coast of Oman as it attempted to exit the Strait of Hormuz. 
+The U.S. military stated that it carried out the airstrikes in response. U.S. Vice President #Vance posted on X, “We will respond to violence with violence,” condemning Iran’s attack.
+
+https://t.co/ifdEKyfPeI",0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Sat Jun 27 10:12:50 +0000 2026,Sat Jun 27 13:36:37 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1045538358856106
+PAIR_6c034b4da86bd48d,twitter:2070782116871405585,twitter:2070811434309603417,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,"US launches new strikes on #Iran after accusing Tehran of breaking ceasefire with drone hit on tanker
+
+The strikes came after the US accused Iran of carrying out a drone attack on a commercial vessel in the Strait of Hormuz on Thursday
+
+https://t.co/Eq7kUfbLBK","🚨 BREAKING:
+
+🇺🇸🇮🇷 IRAN JUST ATTACKED ANOTHER SHIP IN THE STRAIT OF HORMUZ
+
+LAST TIME THEY DID THIS, U.S. RESPONDED WITH STRIKES ON IRAN'S DRONE FACILITIES
+
+US-IRAN INSIDERS SAY THAT TALKS SCHEDULED FOR TOMORROW ARE ABOUT TO FAIL
+
+THIS IS EXTREMELY BAD FOR MARKETS... https://t.co/aVbYk0xzfE",0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Sat Jun 27 08:11:44 +0000 2026,Sat Jun 27 10:08:14 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.10454506573837
+PAIR_c14a2aeb12852517,twitter:2070782116871405585,twitter:2070812501223088595,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,"US launches new strikes on #Iran after accusing Tehran of breaking ceasefire with drone hit on tanker
+
+The strikes came after the US accused Iran of carrying out a drone attack on a commercial vessel in the Strait of Hormuz on Thursday
+
+https://t.co/Eq7kUfbLBK","BREAKING:
+
+🇺🇸🇮🇷 IRAN JUST ATTACKED ANOTHER SHIP IN THE STRAIT OF HORMUZ
+
+LAST TIME THEY DID THIS, U.S. RESPONDED WITH STRIKES ON IRAN'S DRONE FACILITIES
+
+US-IRAN INSIDERS SAY THAT TALKS SCHEDULED FOR TOMORROW ARE ABOUT TO FAIL
+
+THIS IS EXTREMELY BAD FOR MARKETS...",0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Sat Jun 27 08:11:44 +0000 2026,Sat Jun 27 10:12:28 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.10454506573837
+PAIR_003414b7e16727b0,twitter:2070780870445691076,twitter:2070812591946162490,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,"The US military has conducted strikes on Iranian targets after President Donald Trump accused Iran of a ""foolish violation"" of its truce following an attack on a cargo ship in the Strait of Hormuz.  https://t.co/cMfz6a4OKr https://t.co/PhlAJWbPRI","🚨 BREAKING:
+
+🇺🇸🇮🇷 Iran has reportedly attacked another ship in the Strait of Hormuz.
+
+The last time this happened, the U.S. responded with strikes on Iranian drone facilities.
+
+Sources say tomorrow's U.S.-Iran talks are now at risk of collapsing.
+
+If tensions continue to escalate, markets could face significant volatility.",0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Sat Jun 27 08:06:47 +0000 2026,Sat Jun 27 10:12:50 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1040521918445101
+PAIR_2a2171cd82150261,twitter:2070812591946162490,twitter:2070863096944680993,twitter,twitter,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,EVT_003_US_STRIKES_IRAN_20260626,Attack on M/T Kiku near the Strait of Hormuz,US strikes on Iranian missile/drone storage and coastal radar sites,"🚨 BREAKING:
+
+🇺🇸🇮🇷 Iran has reportedly attacked another ship in the Strait of Hormuz.
+
+The last time this happened, the U.S. responded with strikes on Iranian drone facilities.
+
+Sources say tomorrow's U.S.-Iran talks are now at risk of collapsing.
+
+If tensions continue to escalate, markets could face significant volatility.","‼️ The US military has conducted strikes on Iranian targets after President Donald Trump accused Iran of a ""foolish violation"" of its truce following an attack on a cargo ship in the Strait of Hormuz. https://t.co/3TWna2SBMz",0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Sat Jun 27 10:12:50 +0000 2026,Sat Jun 27 13:33:31 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1040521918445101
+PAIR_7ab8d794e41c143f,twitter:2070811321470234686,twitter:2070812642369749356,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,US Strikes Iran in Response to Strait of Hormuz Ship Attack https://t.co/MQ7rojP3mZ,Tanker struck in the Strait of Hormuz as Iran and US launch attacks in region https://t.co/bmVoEb18rk,0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Sat Jun 27 10:07:47 +0000 2026,Sat Jun 27 10:13:02 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1039536907710086
+PAIR_2e0a90ae7676a4c3,twitter:2070782230943707506,twitter:2070921639441686598,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,"Ceasefire Breached
+
+Iran struck a Singapore-flagged container ship in the Strait of Hormuz with a drone, prompting US strikes on Iranian missile and drone storage sites plus coastal radars. 
+
+Washington is signaling it will respond forcefully to attacks on commercial shipping, raising the risk that the current fragile ceasefire will collapse.","@RippleXrpie 🚨NEW: 🇮🇷 Iran struck another oil tanker in the Strait of Hormuz!
+
+I told you before it will not end that fast, Iran doesn’t get it",0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Sat Jun 27 08:12:11 +0000 2026,Sat Jun 27 17:26:09 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1036052726585653
+PAIR_29623a08fdf83696,twitter:2070640755735928854,twitter:2070812701539156037,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_005_MT_KIKU_TANKER_ATTACK_20260627,US strikes on Iranian missile/drone storage and coastal radar sites,Attack on M/T Kiku near the Strait of Hormuz,"US strikes Iran after drone attack on cargo ship in Strait of Hormuz
+https://t.co/XzekBlEBqG","News Alert ! UK military says tanker was struck by projectile in Strait of Hormuz as Iran, US launch attacks in the region, reports AP. https://t.co/V5NkbKtjwa",0,negative,,Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 22:50:01 +0000 2026,Sat Jun 27 10:13:16 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.1022260919192649

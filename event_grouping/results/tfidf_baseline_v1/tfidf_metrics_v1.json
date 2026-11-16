@@ -1,0 +1,79 @@
+{
+    "experiment": "TF-IDF + Cosine Similarity",
+    "experiment_version": "1.0",
+    "input_file": "event_grouping\\data\\pairs\\local_rebuild_check\\post_pairs_weak_v1.csv",
+    "output_file": "event_grouping\\results\\tfidf_baseline_v1\\pair_similarity_tfidf_v1.csv",
+    "dataset": {
+        "total_pairs": 8216,
+        "unique_posts": 134,
+        "positive_pairs": 2327,
+        "negative_pairs": 5889,
+        "pair_type_counts": {
+            "negative": 5148,
+            "positive": 2327,
+            "hard_negative": 741
+        }
+    },
+    "vectorizer": {
+        "analyzer": "word",
+        "ngram_range": [
+            1,
+            2
+        ],
+        "lowercase": true,
+        "min_df": 1,
+        "max_df": 1.0,
+        "sublinear_tf": true,
+        "norm": "l2",
+        "stop_words": null,
+        "url_removal": true,
+        "unique_post_fit": true,
+        "vocabulary_size": 11216
+    },
+    "matrix": {
+        "shape": [
+            134,
+            11216
+        ],
+        "zero_vector_posts": 0
+    },
+    "weak_label_evaluation": {
+        "roc_auc": 0.7597602633390406,
+        "average_precision": 0.5847023159421263,
+        "positive_prevalence": 0.28322784810126583,
+        "pair_type_similarity_distribution": {
+            "hard_negative": {
+                "count": 741,
+                "mean": 0.047732928063141986,
+                "median": 0.040169268588856194,
+                "std": 0.035633278135882546,
+                "min": 0.0015035626841119537,
+                "max": 0.2776630435719668
+            },
+            "negative": {
+                "count": 5148,
+                "mean": 0.0159884262318841,
+                "median": 0.010799135980241917,
+                "std": 0.01764049886142309,
+                "min": 0.0,
+                "max": 0.1443564447400852
+            },
+            "positive": {
+                "count": 2327,
+                "mean": 0.06235121748250739,
+                "median": 0.03501987205023245,
+                "std": 0.09697933596561899,
+                "min": 0.0008879829112769623,
+                "max": 1.0
+            }
+        }
+    },
+    "evaluation_scope": {
+        "label_source": "assistant_first_pass_weak_event_annotation",
+        "evaluation_type": "exploratory_weak_label_agreement",
+        "independent_gold_test_set": false,
+        "train_test_split": null,
+        "threshold_optimization": false,
+        "warning": "Metrics are descriptive agreement with assistant-generated weak labels. They are not verified event-matching accuracy or independent test performance."
+    }
+}

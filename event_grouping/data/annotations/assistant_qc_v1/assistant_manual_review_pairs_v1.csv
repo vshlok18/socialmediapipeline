@@ -1,0 +1,908 @@
+﻿pair_id,post_uid_a,post_uid_b,platform_a,platform_b,event_id_a,event_id_b,event_name_a,event_name_b,text_a,text_b,label,pair_type,hard_negative_reason,source_query_a,source_query_b,created_at_a,created_at_b,review_confidence_a,review_confidence_b,weak_training_role_a,weak_training_role_b,human_gold_status_a,human_gold_status_b,eligible_for_final_test_set_a,eligible_for_final_test_set_b,label_provenance,split,sbert_cosine_similarity,confusion_group,manual_review_flags,manual_pair_action,review_status
+PAIR_a0c8aef2b3afd2ee,twitter:2070705126566936598,twitter:2070921844425953404,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,US strikes on Iranian missile/drone storage and coastal radar sites,Drone attack on M/V Ever Lovely,"🌍 WORLD NEWS DIGEST
+📅 June 27, 2026 · 00:00–12:00 UTC
+
+🔥 BREAKING: US-Iran Conflict Escalates
+• The United States launched military strikes against Iranian targets after Iran attacked a Singaporean cargo ship in the Strait of Hormuz with four drones. One drone struck the upper deck of the vessel. CENTCOM confirmed the retaliatory strikes on Iranian military positions. The IRGC responded by claiming it targeted US military forces in the region, marking a dangerous escalation in the fragile ceasefire.
+
+🕊️ MIDDLE EAST
+• US-Iran talks in Switzerland have made ""encouraging progress"" despite renewed hostilities — both sides agreed to a 60-day roadmap toward a lasting deal. VP Vance hailed ""great progress"" in negotiations even as military strikes continued.
+• Iran's parliament speaker Ghalibaf called the US-Iran deal ""America's declaration of defeat,"" hardening domestic rhetoric even as technical talks proceed.
+• Israel continues attacks in Gaza despite ceasefire claims — an Israeli drone killed a high school student. Strikes also hit southern Lebanon minutes after a new ceasefire took effect.
+• US Senate voted in a bipartisan war powers resolution seeking to block US military action against Iran, rebuking Trump on an unpopular foreign conflict.
+
+🇺🇦 WAR IN UKRAINE
+• Ukraine launched a massive overnight drone bombardment — Russia reported downing 660 Ukrainian drones, one of the largest single-night attacks since the 2022 invasion. Previous record was 556 drones on May 17.
+• Russia declared a state of emergency in occupied Crimea as Ukrainian strikes continue to target oil depots and energy infrastructure. Fuel shortages and power cuts have hit the peninsula.
+• Crimean gas stations have been shut to civilians amid supply disruptions from sustained Ukrainian drone and missile strikes.
+
+🌎 LATIN AMERICA
+• Peru's Keiko Fujimori has secured an insurmountable lead in the presidential runoff, returning the divisive Fujimori dynasty to power. Leftist rival Roberto Sánchez has refused to recognize the result, citing irregularities at 119 consular offices.
+• In Colombia, conservative outsider Abelardo de la Espriella holds a razor-thin lead after a deeply polarized presidential runoff.
+
+🆘 VENEZUELA EARTHQUAKE
+• At least 164 people killed and 971 injured after two powerful back-to-back earthquakes (magnitude 7.5 and 7.2) struck Venezuela. Buildings collapsed in Caracas and La Guaira. Emergency services worked through the night to find survivors. A state of emergency has been declared.
+
+🇪🇺 EUROPE
+• Record-breaking heatwave sweeps Europe — France shattered temperature records with its hottest day ever. Red heatwave alerts are in effect across mainland departments. At least 40 deaths from drowning have been reported as people seek relief.
+• King Charles confirmed he will not live at Buckingham Palace after the completion of a 10-year, £369 million refurbishment program.
+
+🇺🇸 US POLITICS
+• Trump lashed out at ""godless communists"" following progressive wins in US primaries, escalating rhetoric heading into the 2026 midterms.
+• Senate's bipartisan war powers vote on Iran marks the 10th rebuke of the Trump administration on foreign policy this term.
+
+🚀 TECH & BUSINESS
+• Global tech stocks tumbled as investors question AI valuations and rising data center costs. SoftBank plunged, leading a broad selloff in Asian tech. Micron's blowout earnings couldn't stop the slide.
+• Qualcomm acquired a buzzy chip startup specializing in cross-platform AI model execution, accelerating its pivot into generative AI data centers.
+• Apple hiked prices as memory chip costs skyrocket amid supply constraints.
+
+📊 MARKETS
+• Dow Jones closed higher, but S&P 500 and Nasdaq fell as tech selloff gathered pace. Markets digested geopolitical tensions, Iran conflict escalation, and rising concerns over AI infrastructure costs.
+
+---
+⚠️ Sources: Al Jazeera, Reuters, AP News, DW, Barron's, CNBC, The Guardian","𝐈𝐑𝐆𝐂 𝐀𝐓𝐓𝐀𝐂𝐊𝐒 𝐒𝐈𝐍𝐆𝐀𝐏𝐎𝐑𝐄 𝐂𝐀𝐑𝐆𝐎 𝐒𝐇𝐈𝐏 𝐈𝐍 𝐒𝐓𝐑𝐀𝐈𝐓 𝐎𝐅 𝐇𝐎𝐑𝐌𝐔𝐙 — 𝐃𝐄𝐅𝐘𝐈𝐍𝐆 𝐓𝐇𝐄 𝐓𝐄𝐑𝐌𝐒 𝐎𝐅 𝐈𝐑𝐀𝐍’𝐒 𝐎𝐖𝐍 𝐒𝐀𝐍𝐂𝐓𝐈𝐎𝐍𝐒 𝐃𝐄𝐀𝐋
+
+Iran’s Revolutionary Guard struck a Singapore-flagged cargo ship near the Omani coast — the same waters Tehran had promised to keep safe under its Memo of Understanding with the United States.
+
+The deal was simple: the Trump administration unlocked 𝐬𝐚𝐧𝐜𝐭𝐢𝐨𝐧𝐬 𝐫𝐞𝐥𝐢𝐞𝐟 𝐨𝐧 𝐈𝐫𝐚𝐧𝐢𝐚𝐧 𝐨𝐢𝐥 𝐞𝐱𝐩𝐨𝐫𝐭𝐬, and Tehran pledged to guarantee free passage through the Strait of Hormuz. The IRGC just shredded that guarantee.
+
+The attack — a drone or other weapon that struck the 𝐬𝐡𝐢𝐩’𝐬 𝐛𝐫𝐢𝐝𝐠𝐞 with no casualties — wasn’t rogue. Earlier that same day, the IRGC had publicly announced that any ship transiting the strait could only do so on “𝘐𝘳𝘢𝘯𝘪𝘢𝘯-𝘢𝘱𝘱𝘳𝘰𝘷𝘦𝘥 𝘳𝘰𝘶𝘵𝘦𝘴”. That’s a demand for control over international waters. Then they enforced it by force.
+
+The U.S. gave Iran oil revenue and sanctions relief. Iran took the money and immediately tested whether we’d respond. If the answer is silence, Tehran has learned exactly what the MOU is worth.
+
+𝐘𝐨𝐮 𝐜𝐚𝐧’𝐭 𝐧𝐞𝐠𝐨𝐭𝐢𝐚𝐭𝐞 𝐰𝐢𝐭𝐡 𝐚 𝐫𝐞𝐠𝐢𝐦𝐞 𝐭𝐡𝐚𝐭 𝐚𝐭𝐭𝐚𝐜𝐤𝐬 𝐬𝐡𝐢𝐩𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐬𝐚𝐦𝐞 𝐝𝐚𝐲 𝐢𝐭 𝐩𝐫𝐨𝐦𝐢𝐬𝐞𝐬 𝐬𝐚𝐟𝐞 𝐩𝐚𝐬𝐬𝐚𝐠𝐞.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Venezuela earthquake 2026,Iran Strait of Hormuz,Sat Jun 27 03:05:48 +0000 2026,Sat Jun 27 17:26:58 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.6097852,US strikes vs Ever Lovely,A:MULTI_EVENT_POST (twitter:2070705126566936598),A:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_cd70f11cf4483dbe,twitter:2070781625982660740,twitter:2070921844425953404,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,US strikes on Iranian missile/drone storage and coastal radar sites,Drone attack on M/V Ever Lovely,"US-Iran Escalation: 27 June 2026
+
+- 26 June: IRGC drone strikes a commercial cargo vessel in the Strait of Hormuz, disrupting maritime traffic.
+
+- 26-27 June: US forces conduct targeted airstrikes on Iranian missile/drone storage facilities and coastal radar sites near the Strait and Qeshm Island in direct retaliation.
+
+- 27 June: Iranian Revolutionary Guards claim retaliatory strikes on US-linked positions, signaling further risk of escalation.
+
+This exchange marks the first major breach of the fragile post-MoU ceasefire, highlighting persistent challenges in enforcing maritime security and de-escalation in the Gulf.","𝐈𝐑𝐆𝐂 𝐀𝐓𝐓𝐀𝐂𝐊𝐒 𝐒𝐈𝐍𝐆𝐀𝐏𝐎𝐑𝐄 𝐂𝐀𝐑𝐆𝐎 𝐒𝐇𝐈𝐏 𝐈𝐍 𝐒𝐓𝐑𝐀𝐈𝐓 𝐎𝐅 𝐇𝐎𝐑𝐌𝐔𝐙 — 𝐃𝐄𝐅𝐘𝐈𝐍𝐆 𝐓𝐇𝐄 𝐓𝐄𝐑𝐌𝐒 𝐎𝐅 𝐈𝐑𝐀𝐍’𝐒 𝐎𝐖𝐍 𝐒𝐀𝐍𝐂𝐓𝐈𝐎𝐍𝐒 𝐃𝐄𝐀𝐋
+
+Iran’s Revolutionary Guard struck a Singapore-flagged cargo ship near the Omani coast — the same waters Tehran had promised to keep safe under its Memo of Understanding with the United States.
+
+The deal was simple: the Trump administration unlocked 𝐬𝐚𝐧𝐜𝐭𝐢𝐨𝐧𝐬 𝐫𝐞𝐥𝐢𝐞𝐟 𝐨𝐧 𝐈𝐫𝐚𝐧𝐢𝐚𝐧 𝐨𝐢𝐥 𝐞𝐱𝐩𝐨𝐫𝐭𝐬, and Tehran pledged to guarantee free passage through the Strait of Hormuz. The IRGC just shredded that guarantee.
+
+The attack — a drone or other weapon that struck the 𝐬𝐡𝐢𝐩’𝐬 𝐛𝐫𝐢𝐝𝐠𝐞 with no casualties — wasn’t rogue. Earlier that same day, the IRGC had publicly announced that any ship transiting the strait could only do so on “𝘐𝘳𝘢𝘯𝘪𝘢𝘯-𝘢𝘱𝘱𝘳𝘰𝘷𝘦𝘥 𝘳𝘰𝘶𝘵𝘦𝘴”. That’s a demand for control over international waters. Then they enforced it by force.
+
+The U.S. gave Iran oil revenue and sanctions relief. Iran took the money and immediately tested whether we’d respond. If the answer is silence, Tehran has learned exactly what the MOU is worth.
+
+𝐘𝐨𝐮 𝐜𝐚𝐧’𝐭 𝐧𝐞𝐠𝐨𝐭𝐢𝐚𝐭𝐞 𝐰𝐢𝐭𝐡 𝐚 𝐫𝐞𝐠𝐢𝐦𝐞 𝐭𝐡𝐚𝐭 𝐚𝐭𝐭𝐚𝐜𝐤𝐬 𝐬𝐡𝐢𝐩𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐬𝐚𝐦𝐞 𝐝𝐚𝐲 𝐢𝐭 𝐩𝐫𝐨𝐦𝐢𝐬𝐞𝐬 𝐬𝐚𝐟𝐞 𝐩𝐚𝐬𝐬𝐚𝐠𝐞.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Sat Jun 27 08:09:47 +0000 2026,Sat Jun 27 17:26:58 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.6803068,US strikes vs Ever Lovely,A:MULTI_EVENT_POST (twitter:2070781625982660740),A:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_6101fa755efbfee8,twitter:2070863875529159102,twitter:2070921844425953404,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,US strikes on Iranian missile/drone storage and coastal radar sites,Drone attack on M/V Ever Lovely,"On the 26th, U.S. Central Command, which oversees the Middle East, announced on X that it had carried out airstrikes on Iranian missile and drone storage facilities and radar installations. 
+It stated that the strikes were in retaliation for #Iran ’s attack on the 25th against a cargo ship sailing through the Strait of #Hormuz , 
+a key chokepoint for energy transportation. In response to the U.S. airstrikes, the Iranian Revolutionary Guard announced that it had carried out retaliatory attacks against U.S. military bases in the region.
+
+This exchange of attacks is the first since the U.S. and Iran signed a memorandum of understanding to end hostilities on the 17th. 
+If tensions escalate, it could affect U.S.-Iran talks aimed at reaching a final agreement, including on the nuclear issue.
+
+Airstrikes Target Drone Storage Facilities and Other Sites
+In a social media post on the 26th, prior to the announcement of the airstrikes, U.S. President Trump explained that Iran had launched at least four drones on the 25th. 
+He stated that the U.S. military shot down three of them, while the remaining one struck a cargo ship, which reportedly continued on its course. Trump criticized the incident as a “foolish violation of the ceasefire agreement.”
+
+According to U.S. Central Command, the target of the Iranian drone attack was a Singapore-flagged cargo ship sailing off the coast of Oman as it attempted to exit the Strait of Hormuz. 
+The U.S. military stated that it carried out the airstrikes in response. U.S. Vice President #Vance posted on X, “We will respond to violence with violence,” condemning Iran’s attack.
+
+https://t.co/ifdEKyfPeI","𝐈𝐑𝐆𝐂 𝐀𝐓𝐓𝐀𝐂𝐊𝐒 𝐒𝐈𝐍𝐆𝐀𝐏𝐎𝐑𝐄 𝐂𝐀𝐑𝐆𝐎 𝐒𝐇𝐈𝐏 𝐈𝐍 𝐒𝐓𝐑𝐀𝐈𝐓 𝐎𝐅 𝐇𝐎𝐑𝐌𝐔𝐙 — 𝐃𝐄𝐅𝐘𝐈𝐍𝐆 𝐓𝐇𝐄 𝐓𝐄𝐑𝐌𝐒 𝐎𝐅 𝐈𝐑𝐀𝐍’𝐒 𝐎𝐖𝐍 𝐒𝐀𝐍𝐂𝐓𝐈𝐎𝐍𝐒 𝐃𝐄𝐀𝐋
+
+Iran’s Revolutionary Guard struck a Singapore-flagged cargo ship near the Omani coast — the same waters Tehran had promised to keep safe under its Memo of Understanding with the United States.
+
+The deal was simple: the Trump administration unlocked 𝐬𝐚𝐧𝐜𝐭𝐢𝐨𝐧𝐬 𝐫𝐞𝐥𝐢𝐞𝐟 𝐨𝐧 𝐈𝐫𝐚𝐧𝐢𝐚𝐧 𝐨𝐢𝐥 𝐞𝐱𝐩𝐨𝐫𝐭𝐬, and Tehran pledged to guarantee free passage through the Strait of Hormuz. The IRGC just shredded that guarantee.
+
+The attack — a drone or other weapon that struck the 𝐬𝐡𝐢𝐩’𝐬 𝐛𝐫𝐢𝐝𝐠𝐞 with no casualties — wasn’t rogue. Earlier that same day, the IRGC had publicly announced that any ship transiting the strait could only do so on “𝘐𝘳𝘢𝘯𝘪𝘢𝘯-𝘢𝘱𝘱𝘳𝘰𝘷𝘦𝘥 𝘳𝘰𝘶𝘵𝘦𝘴”. That’s a demand for control over international waters. Then they enforced it by force.
+
+The U.S. gave Iran oil revenue and sanctions relief. Iran took the money and immediately tested whether we’d respond. If the answer is silence, Tehran has learned exactly what the MOU is worth.
+
+𝐘𝐨𝐮 𝐜𝐚𝐧’𝐭 𝐧𝐞𝐠𝐨𝐭𝐢𝐚𝐭𝐞 𝐰𝐢𝐭𝐡 𝐚 𝐫𝐞𝐠𝐢𝐦𝐞 𝐭𝐡𝐚𝐭 𝐚𝐭𝐭𝐚𝐜𝐤𝐬 𝐬𝐡𝐢𝐩𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐬𝐚𝐦𝐞 𝐝𝐚𝐲 𝐢𝐭 𝐩𝐫𝐨𝐦𝐢𝐬𝐞𝐬 𝐬𝐚𝐟𝐞 𝐩𝐚𝐬𝐬𝐚𝐠𝐞.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Sat Jun 27 13:36:37 +0000 2026,Sat Jun 27 17:26:58 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.7288926,US strikes vs Ever Lovely,A:MULTI_EVENT_POST (twitter:2070863875529159102),A:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_443910129178e62e,twitter:2070864188122284120,twitter:2070921844425953404,twitter,twitter,EVT_003_US_STRIKES_IRAN_20260626,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,US strikes on Iranian missile/drone storage and coastal radar sites,Drone attack on M/V Ever Lovely,"US-Iran Tensions Flare Again
+
+The US struck Iranian military sites after blaming Tehran for a ship attack near the Strait of Hormuz. 
+
+Iran retaliated by targeting US positions, raising fresh concerns over the fragile ceasefire.","𝐈𝐑𝐆𝐂 𝐀𝐓𝐓𝐀𝐂𝐊𝐒 𝐒𝐈𝐍𝐆𝐀𝐏𝐎𝐑𝐄 𝐂𝐀𝐑𝐆𝐎 𝐒𝐇𝐈𝐏 𝐈𝐍 𝐒𝐓𝐑𝐀𝐈𝐓 𝐎𝐅 𝐇𝐎𝐑𝐌𝐔𝐙 — 𝐃𝐄𝐅𝐘𝐈𝐍𝐆 𝐓𝐇𝐄 𝐓𝐄𝐑𝐌𝐒 𝐎𝐅 𝐈𝐑𝐀𝐍’𝐒 𝐎𝐖𝐍 𝐒𝐀𝐍𝐂𝐓𝐈𝐎𝐍𝐒 𝐃𝐄𝐀𝐋
+
+Iran’s Revolutionary Guard struck a Singapore-flagged cargo ship near the Omani coast — the same waters Tehran had promised to keep safe under its Memo of Understanding with the United States.
+
+The deal was simple: the Trump administration unlocked 𝐬𝐚𝐧𝐜𝐭𝐢𝐨𝐧𝐬 𝐫𝐞𝐥𝐢𝐞𝐟 𝐨𝐧 𝐈𝐫𝐚𝐧𝐢𝐚𝐧 𝐨𝐢𝐥 𝐞𝐱𝐩𝐨𝐫𝐭𝐬, and Tehran pledged to guarantee free passage through the Strait of Hormuz. The IRGC just shredded that guarantee.
+
+The attack — a drone or other weapon that struck the 𝐬𝐡𝐢𝐩’𝐬 𝐛𝐫𝐢𝐝𝐠𝐞 with no casualties — wasn’t rogue. Earlier that same day, the IRGC had publicly announced that any ship transiting the strait could only do so on “𝘐𝘳𝘢𝘯𝘪𝘢𝘯-𝘢𝘱𝘱𝘳𝘰𝘷𝘦𝘥 𝘳𝘰𝘶𝘵𝘦𝘴”. That’s a demand for control over international waters. Then they enforced it by force.
+
+The U.S. gave Iran oil revenue and sanctions relief. Iran took the money and immediately tested whether we’d respond. If the answer is silence, Tehran has learned exactly what the MOU is worth.
+
+𝐘𝐨𝐮 𝐜𝐚𝐧’𝐭 𝐧𝐞𝐠𝐨𝐭𝐢𝐚𝐭𝐞 𝐰𝐢𝐭𝐡 𝐚 𝐫𝐞𝐠𝐢𝐦𝐞 𝐭𝐡𝐚𝐭 𝐚𝐭𝐭𝐚𝐜𝐤𝐬 𝐬𝐡𝐢𝐩𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐬𝐚𝐦𝐞 𝐝𝐚𝐲 𝐢𝐭 𝐩𝐫𝐨𝐦𝐢𝐬𝐞𝐬 𝐬𝐚𝐟𝐞 𝐩𝐚𝐬𝐬𝐚𝐠𝐞.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Sat Jun 27 13:37:51 +0000 2026,Sat Jun 27 17:26:58 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.6025791,US strikes vs Ever Lovely,A:MULTI_EVENT_POST (twitter:2070864188122284120),A:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_9c7164562a30e356,twitter:2070604686051418618,twitter:2070705126566936598,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"Trump Finally Admits Iran Struck a Ship in the Strait
+
+Iran’s navy has spent the last 24 hours making something very clear to Trump, to Israel, and to every shipping company on Earth: nobody moves through the Strait of Hormuz without the IRGC’s permission. Yesterday it was a Singaporean cargo ship that Iran disabled. Multiple vessels are now reportedly turning around and requesting clearance from Iran directly before even attempting the strait.
+
+Now here’s what is incredibly revealing.
+
+Trump finally admitted, for the first time, that something happened. He posted that Iran launched four one-way attack drones at ships crossing the strait, that one of them hit a cargo ship and caused damage, and that the US shot down the other three. He called it a “foolish violation” of the ceasefire.
+
+Notice what’s missing from that post. CENTCOM didn’t acknowledge this yesterday. Trump didn’t acknowledge this yesterday. He only said something once it became too obvious to bury.
+
+Just yesterday, Trump stood in front of farmers and gave a speech where he claimed Iran “no longer has a navy” and that the United States controls the Strait of Hormuz. He also claimed that damaged cargo ship was able to simply continue on its way out of the strait. That part is false.
+
+Trump also told farmers yesterday that Iran has agreed to use all their unfrozen cash to purchase American crops. That’s another blatant lie. A con. Iran has said in no uncertain terms that they will absolutely not be doing that, and that they will have full say over how they spend their money. The signed MOU backs them up.
+
+There’s more on what’s actually happening to US military infrastructure in the region right after this, and trust me, it’s worse than anything the Pentagon wants you to know. If you want to keep getting this kind of reporting without interruption, now is a great time to subscribe to Meidas+.
+
+— Ben Meiselas","🌍 WORLD NEWS DIGEST
+📅 June 27, 2026 · 00:00–12:00 UTC
+
+🔥 BREAKING: US-Iran Conflict Escalates
+• The United States launched military strikes against Iranian targets after Iran attacked a Singaporean cargo ship in the Strait of Hormuz with four drones. One drone struck the upper deck of the vessel. CENTCOM confirmed the retaliatory strikes on Iranian military positions. The IRGC responded by claiming it targeted US military forces in the region, marking a dangerous escalation in the fragile ceasefire.
+
+🕊️ MIDDLE EAST
+• US-Iran talks in Switzerland have made ""encouraging progress"" despite renewed hostilities — both sides agreed to a 60-day roadmap toward a lasting deal. VP Vance hailed ""great progress"" in negotiations even as military strikes continued.
+• Iran's parliament speaker Ghalibaf called the US-Iran deal ""America's declaration of defeat,"" hardening domestic rhetoric even as technical talks proceed.
+• Israel continues attacks in Gaza despite ceasefire claims — an Israeli drone killed a high school student. Strikes also hit southern Lebanon minutes after a new ceasefire took effect.
+• US Senate voted in a bipartisan war powers resolution seeking to block US military action against Iran, rebuking Trump on an unpopular foreign conflict.
+
+🇺🇦 WAR IN UKRAINE
+• Ukraine launched a massive overnight drone bombardment — Russia reported downing 660 Ukrainian drones, one of the largest single-night attacks since the 2022 invasion. Previous record was 556 drones on May 17.
+• Russia declared a state of emergency in occupied Crimea as Ukrainian strikes continue to target oil depots and energy infrastructure. Fuel shortages and power cuts have hit the peninsula.
+• Crimean gas stations have been shut to civilians amid supply disruptions from sustained Ukrainian drone and missile strikes.
+
+🌎 LATIN AMERICA
+• Peru's Keiko Fujimori has secured an insurmountable lead in the presidential runoff, returning the divisive Fujimori dynasty to power. Leftist rival Roberto Sánchez has refused to recognize the result, citing irregularities at 119 consular offices.
+• In Colombia, conservative outsider Abelardo de la Espriella holds a razor-thin lead after a deeply polarized presidential runoff.
+
+🆘 VENEZUELA EARTHQUAKE
+• At least 164 people killed and 971 injured after two powerful back-to-back earthquakes (magnitude 7.5 and 7.2) struck Venezuela. Buildings collapsed in Caracas and La Guaira. Emergency services worked through the night to find survivors. A state of emergency has been declared.
+
+🇪🇺 EUROPE
+• Record-breaking heatwave sweeps Europe — France shattered temperature records with its hottest day ever. Red heatwave alerts are in effect across mainland departments. At least 40 deaths from drowning have been reported as people seek relief.
+• King Charles confirmed he will not live at Buckingham Palace after the completion of a 10-year, £369 million refurbishment program.
+
+🇺🇸 US POLITICS
+• Trump lashed out at ""godless communists"" following progressive wins in US primaries, escalating rhetoric heading into the 2026 midterms.
+• Senate's bipartisan war powers vote on Iran marks the 10th rebuke of the Trump administration on foreign policy this term.
+
+🚀 TECH & BUSINESS
+• Global tech stocks tumbled as investors question AI valuations and rising data center costs. SoftBank plunged, leading a broad selloff in Asian tech. Micron's blowout earnings couldn't stop the slide.
+• Qualcomm acquired a buzzy chip startup specializing in cross-platform AI model execution, accelerating its pivot into generative AI data centers.
+• Apple hiked prices as memory chip costs skyrocket amid supply constraints.
+
+📊 MARKETS
+• Dow Jones closed higher, but S&P 500 and Nasdaq fell as tech selloff gathered pace. Markets digested geopolitical tensions, Iran conflict escalation, and rising concerns over AI infrastructure costs.
+
+---
+⚠️ Sources: Al Jazeera, Reuters, AP News, DW, Barron's, CNBC, The Guardian",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Venezuela earthquake 2026,Fri Jun 26 20:26:41 +0000 2026,Sat Jun 27 03:05:48 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.641883,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070705126566936598),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_80d1adbe597aa50f,twitter:2070604686051418618,twitter:2070781625982660740,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"Trump Finally Admits Iran Struck a Ship in the Strait
+
+Iran’s navy has spent the last 24 hours making something very clear to Trump, to Israel, and to every shipping company on Earth: nobody moves through the Strait of Hormuz without the IRGC’s permission. Yesterday it was a Singaporean cargo ship that Iran disabled. Multiple vessels are now reportedly turning around and requesting clearance from Iran directly before even attempting the strait.
+
+Now here’s what is incredibly revealing.
+
+Trump finally admitted, for the first time, that something happened. He posted that Iran launched four one-way attack drones at ships crossing the strait, that one of them hit a cargo ship and caused damage, and that the US shot down the other three. He called it a “foolish violation” of the ceasefire.
+
+Notice what’s missing from that post. CENTCOM didn’t acknowledge this yesterday. Trump didn’t acknowledge this yesterday. He only said something once it became too obvious to bury.
+
+Just yesterday, Trump stood in front of farmers and gave a speech where he claimed Iran “no longer has a navy” and that the United States controls the Strait of Hormuz. He also claimed that damaged cargo ship was able to simply continue on its way out of the strait. That part is false.
+
+Trump also told farmers yesterday that Iran has agreed to use all their unfrozen cash to purchase American crops. That’s another blatant lie. A con. Iran has said in no uncertain terms that they will absolutely not be doing that, and that they will have full say over how they spend their money. The signed MOU backs them up.
+
+There’s more on what’s actually happening to US military infrastructure in the region right after this, and trust me, it’s worse than anything the Pentagon wants you to know. If you want to keep getting this kind of reporting without interruption, now is a great time to subscribe to Meidas+.
+
+— Ben Meiselas","US-Iran Escalation: 27 June 2026
+
+- 26 June: IRGC drone strikes a commercial cargo vessel in the Strait of Hormuz, disrupting maritime traffic.
+
+- 26-27 June: US forces conduct targeted airstrikes on Iranian missile/drone storage facilities and coastal radar sites near the Strait and Qeshm Island in direct retaliation.
+
+- 27 June: Iranian Revolutionary Guards claim retaliatory strikes on US-linked positions, signaling further risk of escalation.
+
+This exchange marks the first major breach of the fragile post-MoU ceasefire, highlighting persistent challenges in enforcing maritime security and de-escalation in the Gulf.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:26:41 +0000 2026,Sat Jun 27 08:09:47 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.6027275,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070781625982660740),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_ade1c0d9e2edd7fb,twitter:2070604686051418618,twitter:2070863875529159102,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"Trump Finally Admits Iran Struck a Ship in the Strait
+
+Iran’s navy has spent the last 24 hours making something very clear to Trump, to Israel, and to every shipping company on Earth: nobody moves through the Strait of Hormuz without the IRGC’s permission. Yesterday it was a Singaporean cargo ship that Iran disabled. Multiple vessels are now reportedly turning around and requesting clearance from Iran directly before even attempting the strait.
+
+Now here’s what is incredibly revealing.
+
+Trump finally admitted, for the first time, that something happened. He posted that Iran launched four one-way attack drones at ships crossing the strait, that one of them hit a cargo ship and caused damage, and that the US shot down the other three. He called it a “foolish violation” of the ceasefire.
+
+Notice what’s missing from that post. CENTCOM didn’t acknowledge this yesterday. Trump didn’t acknowledge this yesterday. He only said something once it became too obvious to bury.
+
+Just yesterday, Trump stood in front of farmers and gave a speech where he claimed Iran “no longer has a navy” and that the United States controls the Strait of Hormuz. He also claimed that damaged cargo ship was able to simply continue on its way out of the strait. That part is false.
+
+Trump also told farmers yesterday that Iran has agreed to use all their unfrozen cash to purchase American crops. That’s another blatant lie. A con. Iran has said in no uncertain terms that they will absolutely not be doing that, and that they will have full say over how they spend their money. The signed MOU backs them up.
+
+There’s more on what’s actually happening to US military infrastructure in the region right after this, and trust me, it’s worse than anything the Pentagon wants you to know. If you want to keep getting this kind of reporting without interruption, now is a great time to subscribe to Meidas+.
+
+— Ben Meiselas","On the 26th, U.S. Central Command, which oversees the Middle East, announced on X that it had carried out airstrikes on Iranian missile and drone storage facilities and radar installations. 
+It stated that the strikes were in retaliation for #Iran ’s attack on the 25th against a cargo ship sailing through the Strait of #Hormuz , 
+a key chokepoint for energy transportation. In response to the U.S. airstrikes, the Iranian Revolutionary Guard announced that it had carried out retaliatory attacks against U.S. military bases in the region.
+
+This exchange of attacks is the first since the U.S. and Iran signed a memorandum of understanding to end hostilities on the 17th. 
+If tensions escalate, it could affect U.S.-Iran talks aimed at reaching a final agreement, including on the nuclear issue.
+
+Airstrikes Target Drone Storage Facilities and Other Sites
+In a social media post on the 26th, prior to the announcement of the airstrikes, U.S. President Trump explained that Iran had launched at least four drones on the 25th. 
+He stated that the U.S. military shot down three of them, while the remaining one struck a cargo ship, which reportedly continued on its course. Trump criticized the incident as a “foolish violation of the ceasefire agreement.”
+
+According to U.S. Central Command, the target of the Iranian drone attack was a Singapore-flagged cargo ship sailing off the coast of Oman as it attempted to exit the Strait of Hormuz. 
+The U.S. military stated that it carried out the airstrikes in response. U.S. Vice President #Vance posted on X, “We will respond to violence with violence,” condemning Iran’s attack.
+
+https://t.co/ifdEKyfPeI",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:26:41 +0000 2026,Sat Jun 27 13:36:37 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.7902794,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070863875529159102),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_7df624f58b00594e,twitter:2070604686051418618,twitter:2070864188122284120,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"Trump Finally Admits Iran Struck a Ship in the Strait
+
+Iran’s navy has spent the last 24 hours making something very clear to Trump, to Israel, and to every shipping company on Earth: nobody moves through the Strait of Hormuz without the IRGC’s permission. Yesterday it was a Singaporean cargo ship that Iran disabled. Multiple vessels are now reportedly turning around and requesting clearance from Iran directly before even attempting the strait.
+
+Now here’s what is incredibly revealing.
+
+Trump finally admitted, for the first time, that something happened. He posted that Iran launched four one-way attack drones at ships crossing the strait, that one of them hit a cargo ship and caused damage, and that the US shot down the other three. He called it a “foolish violation” of the ceasefire.
+
+Notice what’s missing from that post. CENTCOM didn’t acknowledge this yesterday. Trump didn’t acknowledge this yesterday. He only said something once it became too obvious to bury.
+
+Just yesterday, Trump stood in front of farmers and gave a speech where he claimed Iran “no longer has a navy” and that the United States controls the Strait of Hormuz. He also claimed that damaged cargo ship was able to simply continue on its way out of the strait. That part is false.
+
+Trump also told farmers yesterday that Iran has agreed to use all their unfrozen cash to purchase American crops. That’s another blatant lie. A con. Iran has said in no uncertain terms that they will absolutely not be doing that, and that they will have full say over how they spend their money. The signed MOU backs them up.
+
+There’s more on what’s actually happening to US military infrastructure in the region right after this, and trust me, it’s worse than anything the Pentagon wants you to know. If you want to keep getting this kind of reporting without interruption, now is a great time to subscribe to Meidas+.
+
+— Ben Meiselas","US-Iran Tensions Flare Again
+
+The US struck Iranian military sites after blaming Tehran for a ship attack near the Strait of Hormuz. 
+
+Iran retaliated by targeting US positions, raising fresh concerns over the fragile ceasefire.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:26:41 +0000 2026,Sat Jun 27 13:37:51 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.56589746,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070864188122284120),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_51fc94cddb6d65b2,twitter:2070605063421047195,twitter:2070705126566936598,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"🚨 #BREAKING: 🇺🇸 🇮🇷 President Trump claims Iran has violated a ceasefire agreement, alleging drone strikes targeting ships in the Strait of Hormuz.
+
+The Strait of Hormuz remains one of the most strategically sensitive waterways in the world.
+
+https://t.co/qvHzYVi1wn","🌍 WORLD NEWS DIGEST
+📅 June 27, 2026 · 00:00–12:00 UTC
+
+🔥 BREAKING: US-Iran Conflict Escalates
+• The United States launched military strikes against Iranian targets after Iran attacked a Singaporean cargo ship in the Strait of Hormuz with four drones. One drone struck the upper deck of the vessel. CENTCOM confirmed the retaliatory strikes on Iranian military positions. The IRGC responded by claiming it targeted US military forces in the region, marking a dangerous escalation in the fragile ceasefire.
+
+🕊️ MIDDLE EAST
+• US-Iran talks in Switzerland have made ""encouraging progress"" despite renewed hostilities — both sides agreed to a 60-day roadmap toward a lasting deal. VP Vance hailed ""great progress"" in negotiations even as military strikes continued.
+• Iran's parliament speaker Ghalibaf called the US-Iran deal ""America's declaration of defeat,"" hardening domestic rhetoric even as technical talks proceed.
+• Israel continues attacks in Gaza despite ceasefire claims — an Israeli drone killed a high school student. Strikes also hit southern Lebanon minutes after a new ceasefire took effect.
+• US Senate voted in a bipartisan war powers resolution seeking to block US military action against Iran, rebuking Trump on an unpopular foreign conflict.
+
+🇺🇦 WAR IN UKRAINE
+• Ukraine launched a massive overnight drone bombardment — Russia reported downing 660 Ukrainian drones, one of the largest single-night attacks since the 2022 invasion. Previous record was 556 drones on May 17.
+• Russia declared a state of emergency in occupied Crimea as Ukrainian strikes continue to target oil depots and energy infrastructure. Fuel shortages and power cuts have hit the peninsula.
+• Crimean gas stations have been shut to civilians amid supply disruptions from sustained Ukrainian drone and missile strikes.
+
+🌎 LATIN AMERICA
+• Peru's Keiko Fujimori has secured an insurmountable lead in the presidential runoff, returning the divisive Fujimori dynasty to power. Leftist rival Roberto Sánchez has refused to recognize the result, citing irregularities at 119 consular offices.
+• In Colombia, conservative outsider Abelardo de la Espriella holds a razor-thin lead after a deeply polarized presidential runoff.
+
+🆘 VENEZUELA EARTHQUAKE
+• At least 164 people killed and 971 injured after two powerful back-to-back earthquakes (magnitude 7.5 and 7.2) struck Venezuela. Buildings collapsed in Caracas and La Guaira. Emergency services worked through the night to find survivors. A state of emergency has been declared.
+
+🇪🇺 EUROPE
+• Record-breaking heatwave sweeps Europe — France shattered temperature records with its hottest day ever. Red heatwave alerts are in effect across mainland departments. At least 40 deaths from drowning have been reported as people seek relief.
+• King Charles confirmed he will not live at Buckingham Palace after the completion of a 10-year, £369 million refurbishment program.
+
+🇺🇸 US POLITICS
+• Trump lashed out at ""godless communists"" following progressive wins in US primaries, escalating rhetoric heading into the 2026 midterms.
+• Senate's bipartisan war powers vote on Iran marks the 10th rebuke of the Trump administration on foreign policy this term.
+
+🚀 TECH & BUSINESS
+• Global tech stocks tumbled as investors question AI valuations and rising data center costs. SoftBank plunged, leading a broad selloff in Asian tech. Micron's blowout earnings couldn't stop the slide.
+• Qualcomm acquired a buzzy chip startup specializing in cross-platform AI model execution, accelerating its pivot into generative AI data centers.
+• Apple hiked prices as memory chip costs skyrocket amid supply constraints.
+
+📊 MARKETS
+• Dow Jones closed higher, but S&P 500 and Nasdaq fell as tech selloff gathered pace. Markets digested geopolitical tensions, Iran conflict escalation, and rising concerns over AI infrastructure costs.
+
+---
+⚠️ Sources: Al Jazeera, Reuters, AP News, DW, Barron's, CNBC, The Guardian",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Venezuela earthquake 2026,Fri Jun 26 20:28:11 +0000 2026,Sat Jun 27 03:05:48 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.58870256,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070705126566936598),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_91c528a23805cbd6,twitter:2070605063421047195,twitter:2070781625982660740,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"🚨 #BREAKING: 🇺🇸 🇮🇷 President Trump claims Iran has violated a ceasefire agreement, alleging drone strikes targeting ships in the Strait of Hormuz.
+
+The Strait of Hormuz remains one of the most strategically sensitive waterways in the world.
+
+https://t.co/qvHzYVi1wn","US-Iran Escalation: 27 June 2026
+
+- 26 June: IRGC drone strikes a commercial cargo vessel in the Strait of Hormuz, disrupting maritime traffic.
+
+- 26-27 June: US forces conduct targeted airstrikes on Iranian missile/drone storage facilities and coastal radar sites near the Strait and Qeshm Island in direct retaliation.
+
+- 27 June: Iranian Revolutionary Guards claim retaliatory strikes on US-linked positions, signaling further risk of escalation.
+
+This exchange marks the first major breach of the fragile post-MoU ceasefire, highlighting persistent challenges in enforcing maritime security and de-escalation in the Gulf.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:11 +0000 2026,Sat Jun 27 08:09:47 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.6159814,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070781625982660740),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_d29b506d212e75d0,twitter:2070605063421047195,twitter:2070863875529159102,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"🚨 #BREAKING: 🇺🇸 🇮🇷 President Trump claims Iran has violated a ceasefire agreement, alleging drone strikes targeting ships in the Strait of Hormuz.
+
+The Strait of Hormuz remains one of the most strategically sensitive waterways in the world.
+
+https://t.co/qvHzYVi1wn","On the 26th, U.S. Central Command, which oversees the Middle East, announced on X that it had carried out airstrikes on Iranian missile and drone storage facilities and radar installations. 
+It stated that the strikes were in retaliation for #Iran ’s attack on the 25th against a cargo ship sailing through the Strait of #Hormuz , 
+a key chokepoint for energy transportation. In response to the U.S. airstrikes, the Iranian Revolutionary Guard announced that it had carried out retaliatory attacks against U.S. military bases in the region.
+
+This exchange of attacks is the first since the U.S. and Iran signed a memorandum of understanding to end hostilities on the 17th. 
+If tensions escalate, it could affect U.S.-Iran talks aimed at reaching a final agreement, including on the nuclear issue.
+
+Airstrikes Target Drone Storage Facilities and Other Sites
+In a social media post on the 26th, prior to the announcement of the airstrikes, U.S. President Trump explained that Iran had launched at least four drones on the 25th. 
+He stated that the U.S. military shot down three of them, while the remaining one struck a cargo ship, which reportedly continued on its course. Trump criticized the incident as a “foolish violation of the ceasefire agreement.”
+
+According to U.S. Central Command, the target of the Iranian drone attack was a Singapore-flagged cargo ship sailing off the coast of Oman as it attempted to exit the Strait of Hormuz. 
+The U.S. military stated that it carried out the airstrikes in response. U.S. Vice President #Vance posted on X, “We will respond to violence with violence,” condemning Iran’s attack.
+
+https://t.co/ifdEKyfPeI",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:11 +0000 2026,Sat Jun 27 13:36:37 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.7284575,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070863875529159102),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_33944f7f29eafb29,twitter:2070605063421047195,twitter:2070864188122284120,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"🚨 #BREAKING: 🇺🇸 🇮🇷 President Trump claims Iran has violated a ceasefire agreement, alleging drone strikes targeting ships in the Strait of Hormuz.
+
+The Strait of Hormuz remains one of the most strategically sensitive waterways in the world.
+
+https://t.co/qvHzYVi1wn","US-Iran Tensions Flare Again
+
+The US struck Iranian military sites after blaming Tehran for a ship attack near the Strait of Hormuz. 
+
+Iran retaliated by targeting US positions, raising fresh concerns over the fragile ceasefire.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:11 +0000 2026,Sat Jun 27 13:37:51 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.6436616,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070864188122284120),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_8328b66fd0fbf2b0,twitter:2070605163044241820,twitter:2070705126566936598,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump is blaming Iran for carrying out a drone strike on a cargo ship in the Strait of Hormuz. He calls it a ""foolish violation"" of the ceasefire agreement with the U.S
+
+https://t.co/qZG8MqTbTk","🌍 WORLD NEWS DIGEST
+📅 June 27, 2026 · 00:00–12:00 UTC
+
+🔥 BREAKING: US-Iran Conflict Escalates
+• The United States launched military strikes against Iranian targets after Iran attacked a Singaporean cargo ship in the Strait of Hormuz with four drones. One drone struck the upper deck of the vessel. CENTCOM confirmed the retaliatory strikes on Iranian military positions. The IRGC responded by claiming it targeted US military forces in the region, marking a dangerous escalation in the fragile ceasefire.
+
+🕊️ MIDDLE EAST
+• US-Iran talks in Switzerland have made ""encouraging progress"" despite renewed hostilities — both sides agreed to a 60-day roadmap toward a lasting deal. VP Vance hailed ""great progress"" in negotiations even as military strikes continued.
+• Iran's parliament speaker Ghalibaf called the US-Iran deal ""America's declaration of defeat,"" hardening domestic rhetoric even as technical talks proceed.
+• Israel continues attacks in Gaza despite ceasefire claims — an Israeli drone killed a high school student. Strikes also hit southern Lebanon minutes after a new ceasefire took effect.
+• US Senate voted in a bipartisan war powers resolution seeking to block US military action against Iran, rebuking Trump on an unpopular foreign conflict.
+
+🇺🇦 WAR IN UKRAINE
+• Ukraine launched a massive overnight drone bombardment — Russia reported downing 660 Ukrainian drones, one of the largest single-night attacks since the 2022 invasion. Previous record was 556 drones on May 17.
+• Russia declared a state of emergency in occupied Crimea as Ukrainian strikes continue to target oil depots and energy infrastructure. Fuel shortages and power cuts have hit the peninsula.
+• Crimean gas stations have been shut to civilians amid supply disruptions from sustained Ukrainian drone and missile strikes.
+
+🌎 LATIN AMERICA
+• Peru's Keiko Fujimori has secured an insurmountable lead in the presidential runoff, returning the divisive Fujimori dynasty to power. Leftist rival Roberto Sánchez has refused to recognize the result, citing irregularities at 119 consular offices.
+• In Colombia, conservative outsider Abelardo de la Espriella holds a razor-thin lead after a deeply polarized presidential runoff.
+
+🆘 VENEZUELA EARTHQUAKE
+• At least 164 people killed and 971 injured after two powerful back-to-back earthquakes (magnitude 7.5 and 7.2) struck Venezuela. Buildings collapsed in Caracas and La Guaira. Emergency services worked through the night to find survivors. A state of emergency has been declared.
+
+🇪🇺 EUROPE
+• Record-breaking heatwave sweeps Europe — France shattered temperature records with its hottest day ever. Red heatwave alerts are in effect across mainland departments. At least 40 deaths from drowning have been reported as people seek relief.
+• King Charles confirmed he will not live at Buckingham Palace after the completion of a 10-year, £369 million refurbishment program.
+
+🇺🇸 US POLITICS
+• Trump lashed out at ""godless communists"" following progressive wins in US primaries, escalating rhetoric heading into the 2026 midterms.
+• Senate's bipartisan war powers vote on Iran marks the 10th rebuke of the Trump administration on foreign policy this term.
+
+🚀 TECH & BUSINESS
+• Global tech stocks tumbled as investors question AI valuations and rising data center costs. SoftBank plunged, leading a broad selloff in Asian tech. Micron's blowout earnings couldn't stop the slide.
+• Qualcomm acquired a buzzy chip startup specializing in cross-platform AI model execution, accelerating its pivot into generative AI data centers.
+• Apple hiked prices as memory chip costs skyrocket amid supply constraints.
+
+📊 MARKETS
+• Dow Jones closed higher, but S&P 500 and Nasdaq fell as tech selloff gathered pace. Markets digested geopolitical tensions, Iran conflict escalation, and rising concerns over AI infrastructure costs.
+
+---
+⚠️ Sources: Al Jazeera, Reuters, AP News, DW, Barron's, CNBC, The Guardian",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Venezuela earthquake 2026,Fri Jun 26 20:28:35 +0000 2026,Sat Jun 27 03:05:48 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.528092,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070705126566936598),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_fda89c597bca1a2d,twitter:2070605163044241820,twitter:2070781625982660740,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump is blaming Iran for carrying out a drone strike on a cargo ship in the Strait of Hormuz. He calls it a ""foolish violation"" of the ceasefire agreement with the U.S
+
+https://t.co/qZG8MqTbTk","US-Iran Escalation: 27 June 2026
+
+- 26 June: IRGC drone strikes a commercial cargo vessel in the Strait of Hormuz, disrupting maritime traffic.
+
+- 26-27 June: US forces conduct targeted airstrikes on Iranian missile/drone storage facilities and coastal radar sites near the Strait and Qeshm Island in direct retaliation.
+
+- 27 June: Iranian Revolutionary Guards claim retaliatory strikes on US-linked positions, signaling further risk of escalation.
+
+This exchange marks the first major breach of the fragile post-MoU ceasefire, highlighting persistent challenges in enforcing maritime security and de-escalation in the Gulf.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:35 +0000 2026,Sat Jun 27 08:09:47 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.56367385,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070781625982660740),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_d8b236700c9368b1,twitter:2070605163044241820,twitter:2070863875529159102,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump is blaming Iran for carrying out a drone strike on a cargo ship in the Strait of Hormuz. He calls it a ""foolish violation"" of the ceasefire agreement with the U.S
+
+https://t.co/qZG8MqTbTk","On the 26th, U.S. Central Command, which oversees the Middle East, announced on X that it had carried out airstrikes on Iranian missile and drone storage facilities and radar installations. 
+It stated that the strikes were in retaliation for #Iran ’s attack on the 25th against a cargo ship sailing through the Strait of #Hormuz , 
+a key chokepoint for energy transportation. In response to the U.S. airstrikes, the Iranian Revolutionary Guard announced that it had carried out retaliatory attacks against U.S. military bases in the region.
+
+This exchange of attacks is the first since the U.S. and Iran signed a memorandum of understanding to end hostilities on the 17th. 
+If tensions escalate, it could affect U.S.-Iran talks aimed at reaching a final agreement, including on the nuclear issue.
+
+Airstrikes Target Drone Storage Facilities and Other Sites
+In a social media post on the 26th, prior to the announcement of the airstrikes, U.S. President Trump explained that Iran had launched at least four drones on the 25th. 
+He stated that the U.S. military shot down three of them, while the remaining one struck a cargo ship, which reportedly continued on its course. Trump criticized the incident as a “foolish violation of the ceasefire agreement.”
+
+According to U.S. Central Command, the target of the Iranian drone attack was a Singapore-flagged cargo ship sailing off the coast of Oman as it attempted to exit the Strait of Hormuz. 
+The U.S. military stated that it carried out the airstrikes in response. U.S. Vice President #Vance posted on X, “We will respond to violence with violence,” condemning Iran’s attack.
+
+https://t.co/ifdEKyfPeI",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:35 +0000 2026,Sat Jun 27 13:36:37 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.7868594,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070863875529159102),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_adfed09060b03c86,twitter:2070605163044241820,twitter:2070864188122284120,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump is blaming Iran for carrying out a drone strike on a cargo ship in the Strait of Hormuz. He calls it a ""foolish violation"" of the ceasefire agreement with the U.S
+
+https://t.co/qZG8MqTbTk","US-Iran Tensions Flare Again
+
+The US struck Iranian military sites after blaming Tehran for a ship attack near the Strait of Hormuz. 
+
+Iran retaliated by targeting US positions, raising fresh concerns over the fragile ceasefire.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:28:35 +0000 2026,Sat Jun 27 13:37:51 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.63878417,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070864188122284120),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_81597edee696a764,twitter:2070605553357775181,twitter:2070705126566936598,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,A suspected Iranian drone attack on a commercial ship in the Strait of Hormuz is raising new concerns about the durability of the U.S.-Iran ceasefire and the security of one of the world’s most important shipping lanes. https://t.co/GIe7y3ZwER,"🌍 WORLD NEWS DIGEST
+📅 June 27, 2026 · 00:00–12:00 UTC
+
+🔥 BREAKING: US-Iran Conflict Escalates
+• The United States launched military strikes against Iranian targets after Iran attacked a Singaporean cargo ship in the Strait of Hormuz with four drones. One drone struck the upper deck of the vessel. CENTCOM confirmed the retaliatory strikes on Iranian military positions. The IRGC responded by claiming it targeted US military forces in the region, marking a dangerous escalation in the fragile ceasefire.
+
+🕊️ MIDDLE EAST
+• US-Iran talks in Switzerland have made ""encouraging progress"" despite renewed hostilities — both sides agreed to a 60-day roadmap toward a lasting deal. VP Vance hailed ""great progress"" in negotiations even as military strikes continued.
+• Iran's parliament speaker Ghalibaf called the US-Iran deal ""America's declaration of defeat,"" hardening domestic rhetoric even as technical talks proceed.
+• Israel continues attacks in Gaza despite ceasefire claims — an Israeli drone killed a high school student. Strikes also hit southern Lebanon minutes after a new ceasefire took effect.
+• US Senate voted in a bipartisan war powers resolution seeking to block US military action against Iran, rebuking Trump on an unpopular foreign conflict.
+
+🇺🇦 WAR IN UKRAINE
+• Ukraine launched a massive overnight drone bombardment — Russia reported downing 660 Ukrainian drones, one of the largest single-night attacks since the 2022 invasion. Previous record was 556 drones on May 17.
+• Russia declared a state of emergency in occupied Crimea as Ukrainian strikes continue to target oil depots and energy infrastructure. Fuel shortages and power cuts have hit the peninsula.
+• Crimean gas stations have been shut to civilians amid supply disruptions from sustained Ukrainian drone and missile strikes.
+
+🌎 LATIN AMERICA
+• Peru's Keiko Fujimori has secured an insurmountable lead in the presidential runoff, returning the divisive Fujimori dynasty to power. Leftist rival Roberto Sánchez has refused to recognize the result, citing irregularities at 119 consular offices.
+• In Colombia, conservative outsider Abelardo de la Espriella holds a razor-thin lead after a deeply polarized presidential runoff.
+
+🆘 VENEZUELA EARTHQUAKE
+• At least 164 people killed and 971 injured after two powerful back-to-back earthquakes (magnitude 7.5 and 7.2) struck Venezuela. Buildings collapsed in Caracas and La Guaira. Emergency services worked through the night to find survivors. A state of emergency has been declared.
+
+🇪🇺 EUROPE
+• Record-breaking heatwave sweeps Europe — France shattered temperature records with its hottest day ever. Red heatwave alerts are in effect across mainland departments. At least 40 deaths from drowning have been reported as people seek relief.
+• King Charles confirmed he will not live at Buckingham Palace after the completion of a 10-year, £369 million refurbishment program.
+
+🇺🇸 US POLITICS
+• Trump lashed out at ""godless communists"" following progressive wins in US primaries, escalating rhetoric heading into the 2026 midterms.
+• Senate's bipartisan war powers vote on Iran marks the 10th rebuke of the Trump administration on foreign policy this term.
+
+🚀 TECH & BUSINESS
+• Global tech stocks tumbled as investors question AI valuations and rising data center costs. SoftBank plunged, leading a broad selloff in Asian tech. Micron's blowout earnings couldn't stop the slide.
+• Qualcomm acquired a buzzy chip startup specializing in cross-platform AI model execution, accelerating its pivot into generative AI data centers.
+• Apple hiked prices as memory chip costs skyrocket amid supply constraints.
+
+📊 MARKETS
+• Dow Jones closed higher, but S&P 500 and Nasdaq fell as tech selloff gathered pace. Markets digested geopolitical tensions, Iran conflict escalation, and rising concerns over AI infrastructure costs.
+
+---
+⚠️ Sources: Al Jazeera, Reuters, AP News, DW, Barron's, CNBC, The Guardian",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Venezuela earthquake 2026,Fri Jun 26 20:30:08 +0000 2026,Sat Jun 27 03:05:48 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.5298177,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070705126566936598),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_7ad94256c540566a,twitter:2070605553357775181,twitter:2070781625982660740,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,A suspected Iranian drone attack on a commercial ship in the Strait of Hormuz is raising new concerns about the durability of the U.S.-Iran ceasefire and the security of one of the world’s most important shipping lanes. https://t.co/GIe7y3ZwER,"US-Iran Escalation: 27 June 2026
+
+- 26 June: IRGC drone strikes a commercial cargo vessel in the Strait of Hormuz, disrupting maritime traffic.
+
+- 26-27 June: US forces conduct targeted airstrikes on Iranian missile/drone storage facilities and coastal radar sites near the Strait and Qeshm Island in direct retaliation.
+
+- 27 June: Iranian Revolutionary Guards claim retaliatory strikes on US-linked positions, signaling further risk of escalation.
+
+This exchange marks the first major breach of the fragile post-MoU ceasefire, highlighting persistent challenges in enforcing maritime security and de-escalation in the Gulf.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:30:08 +0000 2026,Sat Jun 27 08:09:47 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.6957838,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070781625982660740),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_4025972622650317,twitter:2070605553357775181,twitter:2070863875529159102,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,A suspected Iranian drone attack on a commercial ship in the Strait of Hormuz is raising new concerns about the durability of the U.S.-Iran ceasefire and the security of one of the world’s most important shipping lanes. https://t.co/GIe7y3ZwER,"On the 26th, U.S. Central Command, which oversees the Middle East, announced on X that it had carried out airstrikes on Iranian missile and drone storage facilities and radar installations. 
+It stated that the strikes were in retaliation for #Iran ’s attack on the 25th against a cargo ship sailing through the Strait of #Hormuz , 
+a key chokepoint for energy transportation. In response to the U.S. airstrikes, the Iranian Revolutionary Guard announced that it had carried out retaliatory attacks against U.S. military bases in the region.
+
+This exchange of attacks is the first since the U.S. and Iran signed a memorandum of understanding to end hostilities on the 17th. 
+If tensions escalate, it could affect U.S.-Iran talks aimed at reaching a final agreement, including on the nuclear issue.
+
+Airstrikes Target Drone Storage Facilities and Other Sites
+In a social media post on the 26th, prior to the announcement of the airstrikes, U.S. President Trump explained that Iran had launched at least four drones on the 25th. 
+He stated that the U.S. military shot down three of them, while the remaining one struck a cargo ship, which reportedly continued on its course. Trump criticized the incident as a “foolish violation of the ceasefire agreement.”
+
+According to U.S. Central Command, the target of the Iranian drone attack was a Singapore-flagged cargo ship sailing off the coast of Oman as it attempted to exit the Strait of Hormuz. 
+The U.S. military stated that it carried out the airstrikes in response. U.S. Vice President #Vance posted on X, “We will respond to violence with violence,” condemning Iran’s attack.
+
+https://t.co/ifdEKyfPeI",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:30:08 +0000 2026,Sat Jun 27 13:36:37 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.6804757,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070863875529159102),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_c77f40ff92394e56,twitter:2070605553357775181,twitter:2070864188122284120,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,A suspected Iranian drone attack on a commercial ship in the Strait of Hormuz is raising new concerns about the durability of the U.S.-Iran ceasefire and the security of one of the world’s most important shipping lanes. https://t.co/GIe7y3ZwER,"US-Iran Tensions Flare Again
+
+The US struck Iranian military sites after blaming Tehran for a ship attack near the Strait of Hormuz. 
+
+Iran retaliated by targeting US positions, raising fresh concerns over the fragile ceasefire.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:30:08 +0000 2026,Sat Jun 27 13:37:51 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.5658898,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070864188122284120),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_cf0da51506ac7e8d,twitter:2070605627747959024,twitter:2070705126566936598,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"@MarioLeb79 Trump: I don’t like Iran firing yesterday at a ship in the Strait of Hormuz, and they should not do that. You will know our response soon
+
+Kenit ido 3al zer bas khalas😂","🌍 WORLD NEWS DIGEST
+📅 June 27, 2026 · 00:00–12:00 UTC
+
+🔥 BREAKING: US-Iran Conflict Escalates
+• The United States launched military strikes against Iranian targets after Iran attacked a Singaporean cargo ship in the Strait of Hormuz with four drones. One drone struck the upper deck of the vessel. CENTCOM confirmed the retaliatory strikes on Iranian military positions. The IRGC responded by claiming it targeted US military forces in the region, marking a dangerous escalation in the fragile ceasefire.
+
+🕊️ MIDDLE EAST
+• US-Iran talks in Switzerland have made ""encouraging progress"" despite renewed hostilities — both sides agreed to a 60-day roadmap toward a lasting deal. VP Vance hailed ""great progress"" in negotiations even as military strikes continued.
+• Iran's parliament speaker Ghalibaf called the US-Iran deal ""America's declaration of defeat,"" hardening domestic rhetoric even as technical talks proceed.
+• Israel continues attacks in Gaza despite ceasefire claims — an Israeli drone killed a high school student. Strikes also hit southern Lebanon minutes after a new ceasefire took effect.
+• US Senate voted in a bipartisan war powers resolution seeking to block US military action against Iran, rebuking Trump on an unpopular foreign conflict.
+
+🇺🇦 WAR IN UKRAINE
+• Ukraine launched a massive overnight drone bombardment — Russia reported downing 660 Ukrainian drones, one of the largest single-night attacks since the 2022 invasion. Previous record was 556 drones on May 17.
+• Russia declared a state of emergency in occupied Crimea as Ukrainian strikes continue to target oil depots and energy infrastructure. Fuel shortages and power cuts have hit the peninsula.
+• Crimean gas stations have been shut to civilians amid supply disruptions from sustained Ukrainian drone and missile strikes.
+
+🌎 LATIN AMERICA
+• Peru's Keiko Fujimori has secured an insurmountable lead in the presidential runoff, returning the divisive Fujimori dynasty to power. Leftist rival Roberto Sánchez has refused to recognize the result, citing irregularities at 119 consular offices.
+• In Colombia, conservative outsider Abelardo de la Espriella holds a razor-thin lead after a deeply polarized presidential runoff.
+
+🆘 VENEZUELA EARTHQUAKE
+• At least 164 people killed and 971 injured after two powerful back-to-back earthquakes (magnitude 7.5 and 7.2) struck Venezuela. Buildings collapsed in Caracas and La Guaira. Emergency services worked through the night to find survivors. A state of emergency has been declared.
+
+🇪🇺 EUROPE
+• Record-breaking heatwave sweeps Europe — France shattered temperature records with its hottest day ever. Red heatwave alerts are in effect across mainland departments. At least 40 deaths from drowning have been reported as people seek relief.
+• King Charles confirmed he will not live at Buckingham Palace after the completion of a 10-year, £369 million refurbishment program.
+
+🇺🇸 US POLITICS
+• Trump lashed out at ""godless communists"" following progressive wins in US primaries, escalating rhetoric heading into the 2026 midterms.
+• Senate's bipartisan war powers vote on Iran marks the 10th rebuke of the Trump administration on foreign policy this term.
+
+🚀 TECH & BUSINESS
+• Global tech stocks tumbled as investors question AI valuations and rising data center costs. SoftBank plunged, leading a broad selloff in Asian tech. Micron's blowout earnings couldn't stop the slide.
+• Qualcomm acquired a buzzy chip startup specializing in cross-platform AI model execution, accelerating its pivot into generative AI data centers.
+• Apple hiked prices as memory chip costs skyrocket amid supply constraints.
+
+📊 MARKETS
+• Dow Jones closed higher, but S&P 500 and Nasdaq fell as tech selloff gathered pace. Markets digested geopolitical tensions, Iran conflict escalation, and rising concerns over AI infrastructure costs.
+
+---
+⚠️ Sources: Al Jazeera, Reuters, AP News, DW, Barron's, CNBC, The Guardian",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Venezuela earthquake 2026,Fri Jun 26 20:30:26 +0000 2026,Sat Jun 27 03:05:48 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.5512141,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070705126566936598),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_3c2361f6a5183c5d,twitter:2070605627747959024,twitter:2070781625982660740,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"@MarioLeb79 Trump: I don’t like Iran firing yesterday at a ship in the Strait of Hormuz, and they should not do that. You will know our response soon
+
+Kenit ido 3al zer bas khalas😂","US-Iran Escalation: 27 June 2026
+
+- 26 June: IRGC drone strikes a commercial cargo vessel in the Strait of Hormuz, disrupting maritime traffic.
+
+- 26-27 June: US forces conduct targeted airstrikes on Iranian missile/drone storage facilities and coastal radar sites near the Strait and Qeshm Island in direct retaliation.
+
+- 27 June: Iranian Revolutionary Guards claim retaliatory strikes on US-linked positions, signaling further risk of escalation.
+
+This exchange marks the first major breach of the fragile post-MoU ceasefire, highlighting persistent challenges in enforcing maritime security and de-escalation in the Gulf.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:30:26 +0000 2026,Sat Jun 27 08:09:47 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.49202746,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070781625982660740),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_c9553ccd6a45c711,twitter:2070605627747959024,twitter:2070863875529159102,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"@MarioLeb79 Trump: I don’t like Iran firing yesterday at a ship in the Strait of Hormuz, and they should not do that. You will know our response soon
+
+Kenit ido 3al zer bas khalas😂","On the 26th, U.S. Central Command, which oversees the Middle East, announced on X that it had carried out airstrikes on Iranian missile and drone storage facilities and radar installations. 
+It stated that the strikes were in retaliation for #Iran ’s attack on the 25th against a cargo ship sailing through the Strait of #Hormuz , 
+a key chokepoint for energy transportation. In response to the U.S. airstrikes, the Iranian Revolutionary Guard announced that it had carried out retaliatory attacks against U.S. military bases in the region.
+
+This exchange of attacks is the first since the U.S. and Iran signed a memorandum of understanding to end hostilities on the 17th. 
+If tensions escalate, it could affect U.S.-Iran talks aimed at reaching a final agreement, including on the nuclear issue.
+
+Airstrikes Target Drone Storage Facilities and Other Sites
+In a social media post on the 26th, prior to the announcement of the airstrikes, U.S. President Trump explained that Iran had launched at least four drones on the 25th. 
+He stated that the U.S. military shot down three of them, while the remaining one struck a cargo ship, which reportedly continued on its course. Trump criticized the incident as a “foolish violation of the ceasefire agreement.”
+
+According to U.S. Central Command, the target of the Iranian drone attack was a Singapore-flagged cargo ship sailing off the coast of Oman as it attempted to exit the Strait of Hormuz. 
+The U.S. military stated that it carried out the airstrikes in response. U.S. Vice President #Vance posted on X, “We will respond to violence with violence,” condemning Iran’s attack.
+
+https://t.co/ifdEKyfPeI",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:30:26 +0000 2026,Sat Jun 27 13:36:37 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.69770753,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070863875529159102),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_994f5efe01f2cf6f,twitter:2070605627747959024,twitter:2070864188122284120,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"@MarioLeb79 Trump: I don’t like Iran firing yesterday at a ship in the Strait of Hormuz, and they should not do that. You will know our response soon
+
+Kenit ido 3al zer bas khalas😂","US-Iran Tensions Flare Again
+
+The US struck Iranian military sites after blaming Tehran for a ship attack near the Strait of Hormuz. 
+
+Iran retaliated by targeting US positions, raising fresh concerns over the fragile ceasefire.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:30:26 +0000 2026,Sat Jun 27 13:37:51 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.5566244,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070864188122284120),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_3d571c11346d3428,twitter:2070605799030694295,twitter:2070705126566936598,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump blamed Iran today for an attack on a ship near Oman, which he said had violated their ceasefire, after Tehran insisted it would control the Strait of Hormuz and warned Gulf states not to side with Washington.
+
+More: https://t.co/9EJ7XJp1mx","🌍 WORLD NEWS DIGEST
+📅 June 27, 2026 · 00:00–12:00 UTC
+
+🔥 BREAKING: US-Iran Conflict Escalates
+• The United States launched military strikes against Iranian targets after Iran attacked a Singaporean cargo ship in the Strait of Hormuz with four drones. One drone struck the upper deck of the vessel. CENTCOM confirmed the retaliatory strikes on Iranian military positions. The IRGC responded by claiming it targeted US military forces in the region, marking a dangerous escalation in the fragile ceasefire.
+
+🕊️ MIDDLE EAST
+• US-Iran talks in Switzerland have made ""encouraging progress"" despite renewed hostilities — both sides agreed to a 60-day roadmap toward a lasting deal. VP Vance hailed ""great progress"" in negotiations even as military strikes continued.
+• Iran's parliament speaker Ghalibaf called the US-Iran deal ""America's declaration of defeat,"" hardening domestic rhetoric even as technical talks proceed.
+• Israel continues attacks in Gaza despite ceasefire claims — an Israeli drone killed a high school student. Strikes also hit southern Lebanon minutes after a new ceasefire took effect.
+• US Senate voted in a bipartisan war powers resolution seeking to block US military action against Iran, rebuking Trump on an unpopular foreign conflict.
+
+🇺🇦 WAR IN UKRAINE
+• Ukraine launched a massive overnight drone bombardment — Russia reported downing 660 Ukrainian drones, one of the largest single-night attacks since the 2022 invasion. Previous record was 556 drones on May 17.
+• Russia declared a state of emergency in occupied Crimea as Ukrainian strikes continue to target oil depots and energy infrastructure. Fuel shortages and power cuts have hit the peninsula.
+• Crimean gas stations have been shut to civilians amid supply disruptions from sustained Ukrainian drone and missile strikes.
+
+🌎 LATIN AMERICA
+• Peru's Keiko Fujimori has secured an insurmountable lead in the presidential runoff, returning the divisive Fujimori dynasty to power. Leftist rival Roberto Sánchez has refused to recognize the result, citing irregularities at 119 consular offices.
+• In Colombia, conservative outsider Abelardo de la Espriella holds a razor-thin lead after a deeply polarized presidential runoff.
+
+🆘 VENEZUELA EARTHQUAKE
+• At least 164 people killed and 971 injured after two powerful back-to-back earthquakes (magnitude 7.5 and 7.2) struck Venezuela. Buildings collapsed in Caracas and La Guaira. Emergency services worked through the night to find survivors. A state of emergency has been declared.
+
+🇪🇺 EUROPE
+• Record-breaking heatwave sweeps Europe — France shattered temperature records with its hottest day ever. Red heatwave alerts are in effect across mainland departments. At least 40 deaths from drowning have been reported as people seek relief.
+• King Charles confirmed he will not live at Buckingham Palace after the completion of a 10-year, £369 million refurbishment program.
+
+🇺🇸 US POLITICS
+• Trump lashed out at ""godless communists"" following progressive wins in US primaries, escalating rhetoric heading into the 2026 midterms.
+• Senate's bipartisan war powers vote on Iran marks the 10th rebuke of the Trump administration on foreign policy this term.
+
+🚀 TECH & BUSINESS
+• Global tech stocks tumbled as investors question AI valuations and rising data center costs. SoftBank plunged, leading a broad selloff in Asian tech. Micron's blowout earnings couldn't stop the slide.
+• Qualcomm acquired a buzzy chip startup specializing in cross-platform AI model execution, accelerating its pivot into generative AI data centers.
+• Apple hiked prices as memory chip costs skyrocket amid supply constraints.
+
+📊 MARKETS
+• Dow Jones closed higher, but S&P 500 and Nasdaq fell as tech selloff gathered pace. Markets digested geopolitical tensions, Iran conflict escalation, and rising concerns over AI infrastructure costs.
+
+---
+⚠️ Sources: Al Jazeera, Reuters, AP News, DW, Barron's, CNBC, The Guardian",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Venezuela earthquake 2026,Fri Jun 26 20:31:07 +0000 2026,Sat Jun 27 03:05:48 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.48914704,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070705126566936598),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_d99efcf1af676d14,twitter:2070605799030694295,twitter:2070781625982660740,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump blamed Iran today for an attack on a ship near Oman, which he said had violated their ceasefire, after Tehran insisted it would control the Strait of Hormuz and warned Gulf states not to side with Washington.
+
+More: https://t.co/9EJ7XJp1mx","US-Iran Escalation: 27 June 2026
+
+- 26 June: IRGC drone strikes a commercial cargo vessel in the Strait of Hormuz, disrupting maritime traffic.
+
+- 26-27 June: US forces conduct targeted airstrikes on Iranian missile/drone storage facilities and coastal radar sites near the Strait and Qeshm Island in direct retaliation.
+
+- 27 June: Iranian Revolutionary Guards claim retaliatory strikes on US-linked positions, signaling further risk of escalation.
+
+This exchange marks the first major breach of the fragile post-MoU ceasefire, highlighting persistent challenges in enforcing maritime security and de-escalation in the Gulf.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:31:07 +0000 2026,Sat Jun 27 08:09:47 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.5165898,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070781625982660740),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_76e947593350834e,twitter:2070605799030694295,twitter:2070863875529159102,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump blamed Iran today for an attack on a ship near Oman, which he said had violated their ceasefire, after Tehran insisted it would control the Strait of Hormuz and warned Gulf states not to side with Washington.
+
+More: https://t.co/9EJ7XJp1mx","On the 26th, U.S. Central Command, which oversees the Middle East, announced on X that it had carried out airstrikes on Iranian missile and drone storage facilities and radar installations. 
+It stated that the strikes were in retaliation for #Iran ’s attack on the 25th against a cargo ship sailing through the Strait of #Hormuz , 
+a key chokepoint for energy transportation. In response to the U.S. airstrikes, the Iranian Revolutionary Guard announced that it had carried out retaliatory attacks against U.S. military bases in the region.
+
+This exchange of attacks is the first since the U.S. and Iran signed a memorandum of understanding to end hostilities on the 17th. 
+If tensions escalate, it could affect U.S.-Iran talks aimed at reaching a final agreement, including on the nuclear issue.
+
+Airstrikes Target Drone Storage Facilities and Other Sites
+In a social media post on the 26th, prior to the announcement of the airstrikes, U.S. President Trump explained that Iran had launched at least four drones on the 25th. 
+He stated that the U.S. military shot down three of them, while the remaining one struck a cargo ship, which reportedly continued on its course. Trump criticized the incident as a “foolish violation of the ceasefire agreement.”
+
+According to U.S. Central Command, the target of the Iranian drone attack was a Singapore-flagged cargo ship sailing off the coast of Oman as it attempted to exit the Strait of Hormuz. 
+The U.S. military stated that it carried out the airstrikes in response. U.S. Vice President #Vance posted on X, “We will respond to violence with violence,” condemning Iran’s attack.
+
+https://t.co/ifdEKyfPeI",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:31:07 +0000 2026,Sat Jun 27 13:36:37 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.71634203,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070863875529159102),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_bdb3eb814341af9a,twitter:2070605799030694295,twitter:2070864188122284120,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"President Donald Trump blamed Iran today for an attack on a ship near Oman, which he said had violated their ceasefire, after Tehran insisted it would control the Strait of Hormuz and warned Gulf states not to side with Washington.
+
+More: https://t.co/9EJ7XJp1mx","US-Iran Tensions Flare Again
+
+The US struck Iranian military sites after blaming Tehran for a ship attack near the Strait of Hormuz. 
+
+Iran retaliated by targeting US positions, raising fresh concerns over the fragile ceasefire.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 20:31:07 +0000 2026,Sat Jun 27 13:37:51 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.69845676,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070864188122284120),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_0c48f5d5476cd6ed,twitter:2070640544749961516,twitter:2070705126566936598,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"The Islamic Republic of Iran shot at least four One Way Attack Drones at Ships transversing the Strait of Hormuz. We knocked down three other Drones. Obviously, this is a foolish violation of our Ceasefire Agreement. President DONALD J. TRUMP https://t.co/DmpsOVhXiM","🌍 WORLD NEWS DIGEST
+📅 June 27, 2026 · 00:00–12:00 UTC
+
+🔥 BREAKING: US-Iran Conflict Escalates
+• The United States launched military strikes against Iranian targets after Iran attacked a Singaporean cargo ship in the Strait of Hormuz with four drones. One drone struck the upper deck of the vessel. CENTCOM confirmed the retaliatory strikes on Iranian military positions. The IRGC responded by claiming it targeted US military forces in the region, marking a dangerous escalation in the fragile ceasefire.
+
+🕊️ MIDDLE EAST
+• US-Iran talks in Switzerland have made ""encouraging progress"" despite renewed hostilities — both sides agreed to a 60-day roadmap toward a lasting deal. VP Vance hailed ""great progress"" in negotiations even as military strikes continued.
+• Iran's parliament speaker Ghalibaf called the US-Iran deal ""America's declaration of defeat,"" hardening domestic rhetoric even as technical talks proceed.
+• Israel continues attacks in Gaza despite ceasefire claims — an Israeli drone killed a high school student. Strikes also hit southern Lebanon minutes after a new ceasefire took effect.
+• US Senate voted in a bipartisan war powers resolution seeking to block US military action against Iran, rebuking Trump on an unpopular foreign conflict.
+
+🇺🇦 WAR IN UKRAINE
+• Ukraine launched a massive overnight drone bombardment — Russia reported downing 660 Ukrainian drones, one of the largest single-night attacks since the 2022 invasion. Previous record was 556 drones on May 17.
+• Russia declared a state of emergency in occupied Crimea as Ukrainian strikes continue to target oil depots and energy infrastructure. Fuel shortages and power cuts have hit the peninsula.
+• Crimean gas stations have been shut to civilians amid supply disruptions from sustained Ukrainian drone and missile strikes.
+
+🌎 LATIN AMERICA
+• Peru's Keiko Fujimori has secured an insurmountable lead in the presidential runoff, returning the divisive Fujimori dynasty to power. Leftist rival Roberto Sánchez has refused to recognize the result, citing irregularities at 119 consular offices.
+• In Colombia, conservative outsider Abelardo de la Espriella holds a razor-thin lead after a deeply polarized presidential runoff.
+
+🆘 VENEZUELA EARTHQUAKE
+• At least 164 people killed and 971 injured after two powerful back-to-back earthquakes (magnitude 7.5 and 7.2) struck Venezuela. Buildings collapsed in Caracas and La Guaira. Emergency services worked through the night to find survivors. A state of emergency has been declared.
+
+🇪🇺 EUROPE
+• Record-breaking heatwave sweeps Europe — France shattered temperature records with its hottest day ever. Red heatwave alerts are in effect across mainland departments. At least 40 deaths from drowning have been reported as people seek relief.
+• King Charles confirmed he will not live at Buckingham Palace after the completion of a 10-year, £369 million refurbishment program.
+
+🇺🇸 US POLITICS
+• Trump lashed out at ""godless communists"" following progressive wins in US primaries, escalating rhetoric heading into the 2026 midterms.
+• Senate's bipartisan war powers vote on Iran marks the 10th rebuke of the Trump administration on foreign policy this term.
+
+🚀 TECH & BUSINESS
+• Global tech stocks tumbled as investors question AI valuations and rising data center costs. SoftBank plunged, leading a broad selloff in Asian tech. Micron's blowout earnings couldn't stop the slide.
+• Qualcomm acquired a buzzy chip startup specializing in cross-platform AI model execution, accelerating its pivot into generative AI data centers.
+• Apple hiked prices as memory chip costs skyrocket amid supply constraints.
+
+📊 MARKETS
+• Dow Jones closed higher, but S&P 500 and Nasdaq fell as tech selloff gathered pace. Markets digested geopolitical tensions, Iran conflict escalation, and rising concerns over AI infrastructure costs.
+
+---
+⚠️ Sources: Al Jazeera, Reuters, AP News, DW, Barron's, CNBC, The Guardian",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Venezuela earthquake 2026,Fri Jun 26 22:49:11 +0000 2026,Sat Jun 27 03:05:48 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.6049272,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070705126566936598),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_9bb266e060501eb7,twitter:2070640544749961516,twitter:2070781625982660740,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"The Islamic Republic of Iran shot at least four One Way Attack Drones at Ships transversing the Strait of Hormuz. We knocked down three other Drones. Obviously, this is a foolish violation of our Ceasefire Agreement. President DONALD J. TRUMP https://t.co/DmpsOVhXiM","US-Iran Escalation: 27 June 2026
+
+- 26 June: IRGC drone strikes a commercial cargo vessel in the Strait of Hormuz, disrupting maritime traffic.
+
+- 26-27 June: US forces conduct targeted airstrikes on Iranian missile/drone storage facilities and coastal radar sites near the Strait and Qeshm Island in direct retaliation.
+
+- 27 June: Iranian Revolutionary Guards claim retaliatory strikes on US-linked positions, signaling further risk of escalation.
+
+This exchange marks the first major breach of the fragile post-MoU ceasefire, highlighting persistent challenges in enforcing maritime security and de-escalation in the Gulf.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 22:49:11 +0000 2026,Sat Jun 27 08:09:47 +0000 2026,medium,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.66280687,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070781625982660740),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_2ac7550bede88fa7,twitter:2070640544749961516,twitter:2070863875529159102,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"The Islamic Republic of Iran shot at least four One Way Attack Drones at Ships transversing the Strait of Hormuz. We knocked down three other Drones. Obviously, this is a foolish violation of our Ceasefire Agreement. President DONALD J. TRUMP https://t.co/DmpsOVhXiM","On the 26th, U.S. Central Command, which oversees the Middle East, announced on X that it had carried out airstrikes on Iranian missile and drone storage facilities and radar installations. 
+It stated that the strikes were in retaliation for #Iran ’s attack on the 25th against a cargo ship sailing through the Strait of #Hormuz , 
+a key chokepoint for energy transportation. In response to the U.S. airstrikes, the Iranian Revolutionary Guard announced that it had carried out retaliatory attacks against U.S. military bases in the region.
+
+This exchange of attacks is the first since the U.S. and Iran signed a memorandum of understanding to end hostilities on the 17th. 
+If tensions escalate, it could affect U.S.-Iran talks aimed at reaching a final agreement, including on the nuclear issue.
+
+Airstrikes Target Drone Storage Facilities and Other Sites
+In a social media post on the 26th, prior to the announcement of the airstrikes, U.S. President Trump explained that Iran had launched at least four drones on the 25th. 
+He stated that the U.S. military shot down three of them, while the remaining one struck a cargo ship, which reportedly continued on its course. Trump criticized the incident as a “foolish violation of the ceasefire agreement.”
+
+According to U.S. Central Command, the target of the Iranian drone attack was a Singapore-flagged cargo ship sailing off the coast of Oman as it attempted to exit the Strait of Hormuz. 
+The U.S. military stated that it carried out the airstrikes in response. U.S. Vice President #Vance posted on X, “We will respond to violence with violence,” condemning Iran’s attack.
+
+https://t.co/ifdEKyfPeI",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 22:49:11 +0000 2026,Sat Jun 27 13:36:37 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.7968497,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070863875529159102),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_0668edd2a2c1adcc,twitter:2070640544749961516,twitter:2070864188122284120,twitter,twitter,EVT_004_MV_EVER_LOVELY_ATTACK_20260625,EVT_003_US_STRIKES_IRAN_20260626,Drone attack on M/V Ever Lovely,US strikes on Iranian missile/drone storage and coastal radar sites,"The Islamic Republic of Iran shot at least four One Way Attack Drones at Ships transversing the Strait of Hormuz. We knocked down three other Drones. Obviously, this is a foolish violation of our Ceasefire Agreement. President DONALD J. TRUMP https://t.co/DmpsOVhXiM","US-Iran Tensions Flare Again
+
+The US struck Iranian military sites after blaming Tehran for a ship attack near the Strait of Hormuz. 
+
+Iran retaliated by targeting US positions, raising fresh concerns over the fragile ceasefire.",0,hard_negative,"US strikes on 26 June versus the preceding 25 June Ever Lovely attack; causally related, distinct occurrences.",Iran Strait of Hormuz,Iran Strait of Hormuz,Fri Jun 26 22:49:11 +0000 2026,Sat Jun 27 13:37:51 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.57788837,US strikes vs Ever Lovely,B:MULTI_EVENT_POST (twitter:2070864188122284120),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_4721ac4fb9d83687,twitter:2070634542633758755,twitter:2070637161934667998,twitter,twitter,EVT_001A_VENEZUELA_M49_QUAKE_20260626,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Offshore Aragua M4.9 earthquake,Northern Venezuela M7.2/M7.5 earthquake sequence,"earthquake M4.9 OFFSHORE ARAGUA, VENEZUELA, 2026-06-26 22:16:14 UTC https://t.co/Cy0hePTVmf #TemblorPR","New episode from the ""All Things Considered"" Podcast: U.S. pledges generous earthquake relief to Venezuela https://t.co/0mhiOHOS95 
+https://t.co/ylu5bKqscT
+2026-06-26T20:49:59Z",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 22:25:20 +0000 2026,Fri Jun 26 22:35:44 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.69377303,Venezuela M4.9 vs earthquake sequence,B:INSUFFICIENT_CONTEXT (twitter:2070637161934667998),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_c94c7551bf7e1355,twitter:2070634542633758755,twitter:2070877310560133300,twitter,twitter,EVT_001A_VENEZUELA_M49_QUAKE_20260626,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Offshore Aragua M4.9 earthquake,Northern Venezuela M7.2/M7.5 earthquake sequence,"earthquake M4.9 OFFSHORE ARAGUA, VENEZUELA, 2026-06-26 22:16:14 UTC https://t.co/Cy0hePTVmf #TemblorPR","🗺️ Venezuela
+
+📅 June 27, 2026
+
+🛰️ Before and after the devastating earthquake in Venezuela — satellite and ground images reveal the shocking transformation of entire areas into rubble.
+
+#VenezuelaEarthquake #BeforeAndAfter #EarthquakeDamage #VenezuelaDisaster #Devastation https://t.co/TBwtbA0nlC",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 22:25:20 +0000 2026,Sat Jun 27 14:30:00 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.8086281,Venezuela M4.9 vs earthquake sequence,B:AMBIGUOUS_EVENT_REFERENCE_MEDIA_UNAVAILABLE (twitter:2070877310560133300),B:HOLD_FOR_SOURCE_OR_MEDIA_CHECK,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_2911618a6304e1b7,twitter:2070634542633758755,twitter:2070921505832124605,twitter,twitter,EVT_001A_VENEZUELA_M49_QUAKE_20260626,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Offshore Aragua M4.9 earthquake,Northern Venezuela M7.2/M7.5 earthquake sequence,"earthquake M4.9 OFFSHORE ARAGUA, VENEZUELA, 2026-06-26 22:16:14 UTC https://t.co/Cy0hePTVmf #TemblorPR","....
+
+-------- Forwarded message ----------
+From: Mercy Corps &lt;team@e.mercycorps.org&gt;
+Date: Thursday, June 25, 2026 at 12:49 PM
+Subject: Venezuela earthquake: We’re closely monitoring the situation",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 22:25:20 +0000 2026,Sat Jun 27 17:25:37 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.8073733,Venezuela M4.9 vs earthquake sequence,B:INSUFFICIENT_CONTEXT (twitter:2070921505832124605),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_e8e3fd5edf2b96c2,twitter:2070637010277048385,twitter:2070637161934667998,twitter,twitter,EVT_001A_VENEZUELA_M49_QUAKE_20260626,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Offshore Aragua M4.9 earthquake,Northern Venezuela M7.2/M7.5 earthquake sequence,"🚨 AHORA: Replica en Venezuela:
+🇻🇪❗️Mag. 4.9 earthquake - Near Coast of Venezuela on Friday, Jun 26, 2026, at 06:16 pm (GMT -4) - 18 minutes ago https://t.co/K0RRKb61Pz","New episode from the ""All Things Considered"" Podcast: U.S. pledges generous earthquake relief to Venezuela https://t.co/0mhiOHOS95 
+https://t.co/ylu5bKqscT
+2026-06-26T20:49:59Z",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 22:35:08 +0000 2026,Fri Jun 26 22:35:44 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.6867404,Venezuela M4.9 vs earthquake sequence,B:INSUFFICIENT_CONTEXT (twitter:2070637161934667998),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_413fa54767887e8c,twitter:2070637010277048385,twitter:2070877310560133300,twitter,twitter,EVT_001A_VENEZUELA_M49_QUAKE_20260626,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Offshore Aragua M4.9 earthquake,Northern Venezuela M7.2/M7.5 earthquake sequence,"🚨 AHORA: Replica en Venezuela:
+🇻🇪❗️Mag. 4.9 earthquake - Near Coast of Venezuela on Friday, Jun 26, 2026, at 06:16 pm (GMT -4) - 18 minutes ago https://t.co/K0RRKb61Pz","🗺️ Venezuela
+
+📅 June 27, 2026
+
+🛰️ Before and after the devastating earthquake in Venezuela — satellite and ground images reveal the shocking transformation of entire areas into rubble.
+
+#VenezuelaEarthquake #BeforeAndAfter #EarthquakeDamage #VenezuelaDisaster #Devastation https://t.co/TBwtbA0nlC",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 22:35:08 +0000 2026,Sat Jun 27 14:30:00 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.8484142,Venezuela M4.9 vs earthquake sequence,B:AMBIGUOUS_EVENT_REFERENCE_MEDIA_UNAVAILABLE (twitter:2070877310560133300),B:HOLD_FOR_SOURCE_OR_MEDIA_CHECK,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_1e991a4e5a42c599,twitter:2070637010277048385,twitter:2070921505832124605,twitter,twitter,EVT_001A_VENEZUELA_M49_QUAKE_20260626,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Offshore Aragua M4.9 earthquake,Northern Venezuela M7.2/M7.5 earthquake sequence,"🚨 AHORA: Replica en Venezuela:
+🇻🇪❗️Mag. 4.9 earthquake - Near Coast of Venezuela on Friday, Jun 26, 2026, at 06:16 pm (GMT -4) - 18 minutes ago https://t.co/K0RRKb61Pz","....
+
+-------- Forwarded message ----------
+From: Mercy Corps &lt;team@e.mercycorps.org&gt;
+Date: Thursday, June 25, 2026 at 12:49 PM
+Subject: Venezuela earthquake: We’re closely monitoring the situation",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 22:35:08 +0000 2026,Sat Jun 27 17:25:37 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.8132034,Venezuela M4.9 vs earthquake sequence,B:INSUFFICIENT_CONTEXT (twitter:2070921505832124605),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_fe4daa5407e9239a,twitter:2070639234667475044,twitter:2070877310560133300,twitter,twitter,EVT_001A_VENEZUELA_M49_QUAKE_20260626,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Offshore Aragua M4.9 earthquake,Northern Venezuela M7.2/M7.5 earthquake sequence,"earthquake M4.9 OFFSHORE ARAGUA, VENEZUELA, 2026-06-26 22:16:14 UTC https://t.co/9M2557wM9B","🗺️ Venezuela
+
+📅 June 27, 2026
+
+🛰️ Before and after the devastating earthquake in Venezuela — satellite and ground images reveal the shocking transformation of entire areas into rubble.
+
+#VenezuelaEarthquake #BeforeAndAfter #EarthquakeDamage #VenezuelaDisaster #Devastation https://t.co/TBwtbA0nlC",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 22:43:58 +0000 2026,Sat Jun 27 14:30:00 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.80282557,Venezuela M4.9 vs earthquake sequence,B:AMBIGUOUS_EVENT_REFERENCE_MEDIA_UNAVAILABLE (twitter:2070877310560133300),B:HOLD_FOR_SOURCE_OR_MEDIA_CHECK,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_4516b12f8ef5e82e,twitter:2070639234667475044,twitter:2070921505832124605,twitter,twitter,EVT_001A_VENEZUELA_M49_QUAKE_20260626,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Offshore Aragua M4.9 earthquake,Northern Venezuela M7.2/M7.5 earthquake sequence,"earthquake M4.9 OFFSHORE ARAGUA, VENEZUELA, 2026-06-26 22:16:14 UTC https://t.co/9M2557wM9B","....
+
+-------- Forwarded message ----------
+From: Mercy Corps &lt;team@e.mercycorps.org&gt;
+Date: Thursday, June 25, 2026 at 12:49 PM
+Subject: Venezuela earthquake: We’re closely monitoring the situation",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 22:43:58 +0000 2026,Sat Jun 27 17:25:37 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.79235184,Venezuela M4.9 vs earthquake sequence,B:INSUFFICIENT_CONTEXT (twitter:2070921505832124605),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_de87507ef5f66ca3,twitter:2070640424113648120,twitter:2070877310560133300,twitter,twitter,EVT_001A_VENEZUELA_M49_QUAKE_20260626,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Offshore Aragua M4.9 earthquake,Northern Venezuela M7.2/M7.5 earthquake sequence,"On 2026-06-26, at 22:16:11 (UTC), there was an earthquake around 54 km N of El Limón, Venezuela. The depth of the hypocenter is about 10.0km, and the magnitude of the earthquake is estimated to be about 4.7.
+https://t.co/f35ElENjPa https://t.co/wHV2Z268aN","🗺️ Venezuela
+
+📅 June 27, 2026
+
+🛰️ Before and after the devastating earthquake in Venezuela — satellite and ground images reveal the shocking transformation of entire areas into rubble.
+
+#VenezuelaEarthquake #BeforeAndAfter #EarthquakeDamage #VenezuelaDisaster #Devastation https://t.co/TBwtbA0nlC",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 22:48:42 +0000 2026,Sat Jun 27 14:30:00 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.64746094,Venezuela M4.9 vs earthquake sequence,B:AMBIGUOUS_EVENT_REFERENCE_MEDIA_UNAVAILABLE (twitter:2070877310560133300),B:HOLD_FOR_SOURCE_OR_MEDIA_CHECK,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_ab04e871e38ecb33,twitter:2070640424113648120,twitter:2070921505832124605,twitter,twitter,EVT_001A_VENEZUELA_M49_QUAKE_20260626,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Offshore Aragua M4.9 earthquake,Northern Venezuela M7.2/M7.5 earthquake sequence,"On 2026-06-26, at 22:16:11 (UTC), there was an earthquake around 54 km N of El Limón, Venezuela. The depth of the hypocenter is about 10.0km, and the magnitude of the earthquake is estimated to be about 4.7.
+https://t.co/f35ElENjPa https://t.co/wHV2Z268aN","....
+
+-------- Forwarded message ----------
+From: Mercy Corps &lt;team@e.mercycorps.org&gt;
+Date: Thursday, June 25, 2026 at 12:49 PM
+Subject: Venezuela earthquake: We’re closely monitoring the situation",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 22:48:42 +0000 2026,Sat Jun 27 17:25:37 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.66105926,Venezuela M4.9 vs earthquake sequence,B:INSUFFICIENT_CONTEXT (twitter:2070921505832124605),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_96ab18ee232bf996,twitter:2070786359212576975,twitter:2070877310560133300,twitter,twitter,EVT_001A_VENEZUELA_M49_QUAKE_20260626,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Offshore Aragua M4.9 earthquake,Northern Venezuela M7.2/M7.5 earthquake sequence,"On June 26, 2026, Venezuela was once again shaken by seismic activity, with a magnitude 4.9 earthquake striking off its coast. According to reports and data this event follows a string of tremors in the region, adding stress to areas still recovering from previous shakes. Please pray for the country!","🗺️ Venezuela
+
+📅 June 27, 2026
+
+🛰️ Before and after the devastating earthquake in Venezuela — satellite and ground images reveal the shocking transformation of entire areas into rubble.
+
+#VenezuelaEarthquake #BeforeAndAfter #EarthquakeDamage #VenezuelaDisaster #Devastation https://t.co/TBwtbA0nlC",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Sat Jun 27 08:28:36 +0000 2026,Sat Jun 27 14:30:00 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.7695638,Venezuela M4.9 vs earthquake sequence,B:AMBIGUOUS_EVENT_REFERENCE_MEDIA_UNAVAILABLE (twitter:2070877310560133300),B:HOLD_FOR_SOURCE_OR_MEDIA_CHECK,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_9c12c852b13306f1,twitter:2070786359212576975,twitter:2070921505832124605,twitter,twitter,EVT_001A_VENEZUELA_M49_QUAKE_20260626,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,Offshore Aragua M4.9 earthquake,Northern Venezuela M7.2/M7.5 earthquake sequence,"On June 26, 2026, Venezuela was once again shaken by seismic activity, with a magnitude 4.9 earthquake striking off its coast. According to reports and data this event follows a string of tremors in the region, adding stress to areas still recovering from previous shakes. Please pray for the country!","....
+
+-------- Forwarded message ----------
+From: Mercy Corps &lt;team@e.mercycorps.org&gt;
+Date: Thursday, June 25, 2026 at 12:49 PM
+Subject: Venezuela earthquake: We’re closely monitoring the situation",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Sat Jun 27 08:28:36 +0000 2026,Sat Jun 27 17:25:37 +0000 2026,high,medium,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.72604173,Venezuela M4.9 vs earthquake sequence,B:INSUFFICIENT_CONTEXT (twitter:2070921505832124605),B:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_1b91400bb77d0ee1,twitter:2070575356713513009,twitter:2070634542633758755,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001A_VENEZUELA_M49_QUAKE_20260626,Northern Venezuela M7.2/M7.5 earthquake sequence,Offshore Aragua M4.9 earthquake,"Will US forces enter Venezuela again under Trump
+The US military entered Venezuela in June 2026 for earthquake relief, not invasion, testing the new government's stability and shifting regional
+
+https://t.co/y0wAG157ti
+
+#Venezuela #Trump #Politics #Polymarket","earthquake M4.9 OFFSHORE ARAGUA, VENEZUELA, 2026-06-26 22:16:14 UTC https://t.co/Cy0hePTVmf #TemblorPR",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 18:30:09 +0000 2026,Fri Jun 26 22:25:20 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.5599446,Venezuela M4.9 vs earthquake sequence,A:BROAD_CONTEXT_NOT_EVENT_SPECIFIC (twitter:2070575356713513009),A:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_38ecf39b264319fb,twitter:2070575356713513009,twitter:2070637010277048385,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001A_VENEZUELA_M49_QUAKE_20260626,Northern Venezuela M7.2/M7.5 earthquake sequence,Offshore Aragua M4.9 earthquake,"Will US forces enter Venezuela again under Trump
+The US military entered Venezuela in June 2026 for earthquake relief, not invasion, testing the new government's stability and shifting regional
+
+https://t.co/y0wAG157ti
+
+#Venezuela #Trump #Politics #Polymarket","🚨 AHORA: Replica en Venezuela:
+🇻🇪❗️Mag. 4.9 earthquake - Near Coast of Venezuela on Friday, Jun 26, 2026, at 06:16 pm (GMT -4) - 18 minutes ago https://t.co/K0RRKb61Pz",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 18:30:09 +0000 2026,Fri Jun 26 22:35:08 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.6360974,Venezuela M4.9 vs earthquake sequence,A:BROAD_CONTEXT_NOT_EVENT_SPECIFIC (twitter:2070575356713513009),A:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_528f737685eb3a18,twitter:2070575356713513009,twitter:2070639234667475044,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001A_VENEZUELA_M49_QUAKE_20260626,Northern Venezuela M7.2/M7.5 earthquake sequence,Offshore Aragua M4.9 earthquake,"Will US forces enter Venezuela again under Trump
+The US military entered Venezuela in June 2026 for earthquake relief, not invasion, testing the new government's stability and shifting regional
+
+https://t.co/y0wAG157ti
+
+#Venezuela #Trump #Politics #Polymarket","earthquake M4.9 OFFSHORE ARAGUA, VENEZUELA, 2026-06-26 22:16:14 UTC https://t.co/9M2557wM9B",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 18:30:09 +0000 2026,Fri Jun 26 22:43:58 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.5594053,Venezuela M4.9 vs earthquake sequence,A:BROAD_CONTEXT_NOT_EVENT_SPECIFIC (twitter:2070575356713513009),A:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_9ae60ce9e2b01b4a,twitter:2070575356713513009,twitter:2070640424113648120,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001A_VENEZUELA_M49_QUAKE_20260626,Northern Venezuela M7.2/M7.5 earthquake sequence,Offshore Aragua M4.9 earthquake,"Will US forces enter Venezuela again under Trump
+The US military entered Venezuela in June 2026 for earthquake relief, not invasion, testing the new government's stability and shifting regional
+
+https://t.co/y0wAG157ti
+
+#Venezuela #Trump #Politics #Polymarket","On 2026-06-26, at 22:16:11 (UTC), there was an earthquake around 54 km N of El Limón, Venezuela. The depth of the hypocenter is about 10.0km, and the magnitude of the earthquake is estimated to be about 4.7.
+https://t.co/f35ElENjPa https://t.co/wHV2Z268aN",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 18:30:09 +0000 2026,Fri Jun 26 22:48:42 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.48767954,Venezuela M4.9 vs earthquake sequence,A:BROAD_CONTEXT_NOT_EVENT_SPECIFIC (twitter:2070575356713513009),A:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_0f98dcc09c37c3d5,twitter:2070575356713513009,twitter:2070786359212576975,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001A_VENEZUELA_M49_QUAKE_20260626,Northern Venezuela M7.2/M7.5 earthquake sequence,Offshore Aragua M4.9 earthquake,"Will US forces enter Venezuela again under Trump
+The US military entered Venezuela in June 2026 for earthquake relief, not invasion, testing the new government's stability and shifting regional
+
+https://t.co/y0wAG157ti
+
+#Venezuela #Trump #Politics #Polymarket","On June 26, 2026, Venezuela was once again shaken by seismic activity, with a magnitude 4.9 earthquake striking off its coast. According to reports and data this event follows a string of tremors in the region, adding stress to areas still recovering from previous shakes. Please pray for the country!",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 18:30:09 +0000 2026,Sat Jun 27 08:28:36 +0000 2026,medium,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.62120616,Venezuela M4.9 vs earthquake sequence,A:BROAD_CONTEXT_NOT_EVENT_SPECIFIC (twitter:2070575356713513009),A:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_5720f9ec61b7d78e,twitter:2070585399601209397,twitter:2070634542633758755,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001A_VENEZUELA_M49_QUAKE_20260626,Northern Venezuela M7.2/M7.5 earthquake sequence,Offshore Aragua M4.9 earthquake,"🎙️ ON THE LORD'S SIDE (OTLS) — Christian perspectives on news and current events.
+
+June 26, 2026 - Three stories this morning:
+🔹 A few seconds of earthquake have flattened high-rise buildings in Venezuela 
+
+🔹 Nigeria's First Lady is proudly handing poor citizens grants to start roadside akara and roasted-corn stalls.
+
+🔹 A retired broadcaster was murdered by a man who once guarded her gate, who reportedly confessed he did it ""to teach her a lesson.""
+
+▶️ Listen now on https://t.co/QtzBXerOhn
+
+▶️ Listen now on Spotify: https://t.co/47B4KQhj9o
+📣 Join our WhatsApp Channel: https://t.co/0hZkU5CIxt
+📲 Follow GospelBells Radio on X: @GospelBelsRadio
+📲 Follow Olufemi on X: @OlufemiOG","earthquake M4.9 OFFSHORE ARAGUA, VENEZUELA, 2026-06-26 22:16:14 UTC https://t.co/Cy0hePTVmf #TemblorPR",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 19:10:03 +0000 2026,Fri Jun 26 22:25:20 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.4444432,Venezuela M4.9 vs earthquake sequence,A:MULTI_EVENT_POST (twitter:2070585399601209397),A:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_56f5af06be243d83,twitter:2070585399601209397,twitter:2070637010277048385,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001A_VENEZUELA_M49_QUAKE_20260626,Northern Venezuela M7.2/M7.5 earthquake sequence,Offshore Aragua M4.9 earthquake,"🎙️ ON THE LORD'S SIDE (OTLS) — Christian perspectives on news and current events.
+
+June 26, 2026 - Three stories this morning:
+🔹 A few seconds of earthquake have flattened high-rise buildings in Venezuela 
+
+🔹 Nigeria's First Lady is proudly handing poor citizens grants to start roadside akara and roasted-corn stalls.
+
+🔹 A retired broadcaster was murdered by a man who once guarded her gate, who reportedly confessed he did it ""to teach her a lesson.""
+
+▶️ Listen now on https://t.co/QtzBXerOhn
+
+▶️ Listen now on Spotify: https://t.co/47B4KQhj9o
+📣 Join our WhatsApp Channel: https://t.co/0hZkU5CIxt
+📲 Follow GospelBells Radio on X: @GospelBelsRadio
+📲 Follow Olufemi on X: @OlufemiOG","🚨 AHORA: Replica en Venezuela:
+🇻🇪❗️Mag. 4.9 earthquake - Near Coast of Venezuela on Friday, Jun 26, 2026, at 06:16 pm (GMT -4) - 18 minutes ago https://t.co/K0RRKb61Pz",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 19:10:03 +0000 2026,Fri Jun 26 22:35:08 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.406448,Venezuela M4.9 vs earthquake sequence,A:MULTI_EVENT_POST (twitter:2070585399601209397),A:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_1b4b3749cd8629e8,twitter:2070585399601209397,twitter:2070639234667475044,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001A_VENEZUELA_M49_QUAKE_20260626,Northern Venezuela M7.2/M7.5 earthquake sequence,Offshore Aragua M4.9 earthquake,"🎙️ ON THE LORD'S SIDE (OTLS) — Christian perspectives on news and current events.
+
+June 26, 2026 - Three stories this morning:
+🔹 A few seconds of earthquake have flattened high-rise buildings in Venezuela 
+
+🔹 Nigeria's First Lady is proudly handing poor citizens grants to start roadside akara and roasted-corn stalls.
+
+🔹 A retired broadcaster was murdered by a man who once guarded her gate, who reportedly confessed he did it ""to teach her a lesson.""
+
+▶️ Listen now on https://t.co/QtzBXerOhn
+
+▶️ Listen now on Spotify: https://t.co/47B4KQhj9o
+📣 Join our WhatsApp Channel: https://t.co/0hZkU5CIxt
+📲 Follow GospelBells Radio on X: @GospelBelsRadio
+📲 Follow Olufemi on X: @OlufemiOG","earthquake M4.9 OFFSHORE ARAGUA, VENEZUELA, 2026-06-26 22:16:14 UTC https://t.co/9M2557wM9B",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 19:10:03 +0000 2026,Fri Jun 26 22:43:58 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.4257046,Venezuela M4.9 vs earthquake sequence,A:MULTI_EVENT_POST (twitter:2070585399601209397),A:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_3bdd628124922b92,twitter:2070585399601209397,twitter:2070640424113648120,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001A_VENEZUELA_M49_QUAKE_20260626,Northern Venezuela M7.2/M7.5 earthquake sequence,Offshore Aragua M4.9 earthquake,"🎙️ ON THE LORD'S SIDE (OTLS) — Christian perspectives on news and current events.
+
+June 26, 2026 - Three stories this morning:
+🔹 A few seconds of earthquake have flattened high-rise buildings in Venezuela 
+
+🔹 Nigeria's First Lady is proudly handing poor citizens grants to start roadside akara and roasted-corn stalls.
+
+🔹 A retired broadcaster was murdered by a man who once guarded her gate, who reportedly confessed he did it ""to teach her a lesson.""
+
+▶️ Listen now on https://t.co/QtzBXerOhn
+
+▶️ Listen now on Spotify: https://t.co/47B4KQhj9o
+📣 Join our WhatsApp Channel: https://t.co/0hZkU5CIxt
+📲 Follow GospelBells Radio on X: @GospelBelsRadio
+📲 Follow Olufemi on X: @OlufemiOG","On 2026-06-26, at 22:16:11 (UTC), there was an earthquake around 54 km N of El Limón, Venezuela. The depth of the hypocenter is about 10.0km, and the magnitude of the earthquake is estimated to be about 4.7.
+https://t.co/f35ElENjPa https://t.co/wHV2Z268aN",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 19:10:03 +0000 2026,Fri Jun 26 22:48:42 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.29486355,Venezuela M4.9 vs earthquake sequence,A:MULTI_EVENT_POST (twitter:2070585399601209397),A:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_1ccbe70258052626,twitter:2070585399601209397,twitter:2070786359212576975,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001A_VENEZUELA_M49_QUAKE_20260626,Northern Venezuela M7.2/M7.5 earthquake sequence,Offshore Aragua M4.9 earthquake,"🎙️ ON THE LORD'S SIDE (OTLS) — Christian perspectives on news and current events.
+
+June 26, 2026 - Three stories this morning:
+🔹 A few seconds of earthquake have flattened high-rise buildings in Venezuela 
+
+🔹 Nigeria's First Lady is proudly handing poor citizens grants to start roadside akara and roasted-corn stalls.
+
+🔹 A retired broadcaster was murdered by a man who once guarded her gate, who reportedly confessed he did it ""to teach her a lesson.""
+
+▶️ Listen now on https://t.co/QtzBXerOhn
+
+▶️ Listen now on Spotify: https://t.co/47B4KQhj9o
+📣 Join our WhatsApp Channel: https://t.co/0hZkU5CIxt
+📲 Follow GospelBells Radio on X: @GospelBelsRadio
+📲 Follow Olufemi on X: @OlufemiOG","On June 26, 2026, Venezuela was once again shaken by seismic activity, with a magnitude 4.9 earthquake striking off its coast. According to reports and data this event follows a string of tremors in the region, adding stress to areas still recovering from previous shakes. Please pray for the country!",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 19:10:03 +0000 2026,Sat Jun 27 08:28:36 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.3468621,Venezuela M4.9 vs earthquake sequence,A:MULTI_EVENT_POST (twitter:2070585399601209397),A:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_fc3115871d2bef37,twitter:2070637161934667998,twitter:2070639234667475044,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001A_VENEZUELA_M49_QUAKE_20260626,Northern Venezuela M7.2/M7.5 earthquake sequence,Offshore Aragua M4.9 earthquake,"New episode from the ""All Things Considered"" Podcast: U.S. pledges generous earthquake relief to Venezuela https://t.co/0mhiOHOS95 
+https://t.co/ylu5bKqscT
+2026-06-26T20:49:59Z","earthquake M4.9 OFFSHORE ARAGUA, VENEZUELA, 2026-06-26 22:16:14 UTC https://t.co/9M2557wM9B",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 22:35:44 +0000 2026,Fri Jun 26 22:43:58 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.6785269,Venezuela M4.9 vs earthquake sequence,A:INSUFFICIENT_CONTEXT (twitter:2070637161934667998),A:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_538ec973d40831c2,twitter:2070637161934667998,twitter:2070640424113648120,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001A_VENEZUELA_M49_QUAKE_20260626,Northern Venezuela M7.2/M7.5 earthquake sequence,Offshore Aragua M4.9 earthquake,"New episode from the ""All Things Considered"" Podcast: U.S. pledges generous earthquake relief to Venezuela https://t.co/0mhiOHOS95 
+https://t.co/ylu5bKqscT
+2026-06-26T20:49:59Z","On 2026-06-26, at 22:16:11 (UTC), there was an earthquake around 54 km N of El Limón, Venezuela. The depth of the hypocenter is about 10.0km, and the magnitude of the earthquake is estimated to be about 4.7.
+https://t.co/f35ElENjPa https://t.co/wHV2Z268aN",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 22:35:44 +0000 2026,Fri Jun 26 22:48:42 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.57130766,Venezuela M4.9 vs earthquake sequence,A:INSUFFICIENT_CONTEXT (twitter:2070637161934667998),A:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
+PAIR_eaffaee4240812d7,twitter:2070637161934667998,twitter:2070786359212576975,twitter,twitter,EVT_001_VENEZUELA_EARTHQUAKE_SEQUENCE_20260624,EVT_001A_VENEZUELA_M49_QUAKE_20260626,Northern Venezuela M7.2/M7.5 earthquake sequence,Offshore Aragua M4.9 earthquake,"New episode from the ""All Things Considered"" Podcast: U.S. pledges generous earthquake relief to Venezuela https://t.co/0mhiOHOS95 
+https://t.co/ylu5bKqscT
+2026-06-26T20:49:59Z","On June 26, 2026, Venezuela was once again shaken by seismic activity, with a magnitude 4.9 earthquake striking off its coast. According to reports and data this event follows a string of tremors in the region, adding stress to areas still recovering from previous shakes. Please pray for the country!",0,hard_negative,"Related Venezuela seismic activity, but the 26 June M4.9 tremor is a separate occurrence-level event.",Venezuela earthquake 2026,Venezuela earthquake 2026,Fri Jun 26 22:35:44 +0000 2026,Sat Jun 27 08:28:36 +0000 2026,high,high,weak_positive_candidate_pending_QC,weak_positive_candidate_pending_QC,NOT_HUMAN_VERIFIED,NOT_HUMAN_VERIFIED,NO,NO,assistant_first_pass_weak_event_annotation,UNASSIGNED_WEAK_LABELS,0.6488238,Venezuela M4.9 vs earthquake sequence,A:INSUFFICIENT_CONTEXT (twitter:2070637161934667998),A:EXCLUDE_FROM_SINGLE_EVENT_PAIRS,ASSISTANT_MANUAL_REVIEW_PENDING_HUMAN_QC
